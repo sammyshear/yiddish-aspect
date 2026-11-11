@@ -1,0 +1,1 @@
+This transcript data is all pulled from the [Corpus of Spoken Yiddish in Europe (CSYE)](https://github.com/YiddishCorpus/CSYE-Transcripts). More information about the corpus can be found on [the project's website](https://www.yiddishcorpus.org/csye/about/) and their [user guide](https://www.yiddishcorpus.org/csye/user-guide/).
