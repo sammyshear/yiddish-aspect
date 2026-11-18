@@ -3,13 +3,13 @@ library(stringr)
 library(readr)
 library(dplyr)
 
-txt2csv <- function(mydir, mycsvfilepath) {
-  myfiles <- list.files(mydir,
+txt2csv <- function(my_dir, my_csv_filepath) {
+  my_files <- list.files(my_dir,
     full.names = TRUE,
     pattern = "*.txt", recursive = TRUE
   )
 
-  mytxts <- myfiles |>
+  my_txts <- my_files |>
     lapply(
       str_replace_all, "\"", "\"\""
     ) |>
@@ -23,12 +23,12 @@ txt2csv <- function(mydir, mycsvfilepath) {
       quote = ""
     )
 
-  mytxtsdf <- bind_rows(mytxts)
+  my_txts_df <- bind_rows(my_txts)
 
 
-  write_csv(mytxtsdf, paste0(mycsvfilepath, ".csv"), quote = "all")
+  write_csv(my_txts_df, paste0(my_csv_filepath, ".csv"), quote = "all")
   message(paste0(
-    "Your CSV file is called ", paste0(mycsvfilepath, ".csv"),
+    "Your CSV file is called ", paste0(my_csv_filepath, ".csv"),
     " and can be found in ", getwd()
   ))
 }

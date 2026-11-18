@@ -2,9 +2,9 @@ library(stringr)
 library(dplyr)
 library(readr)
 
-cleanspeakers <- function(mycsv) {
-  mydf <- read_csv(mycsv, col_types = "ccc")
-  mydf <- mydf |>
+clean_speakers <- function(my_csv) {
+  my_df <- read_csv(my_csv, col_types = "ccc")
+  my_df <- my_df |>
     mutate(
       filename = str_replace_all(
         filename, # nolint: object_usage_linter.
@@ -28,24 +28,28 @@ cleanspeakers <- function(mycsv) {
     ) |>
     mutate(filename = str_squish(filename))
 
-  mydf <- mydf |>
+  my_df <- my_df |>
     rowwise() |>
     filter(filename == speaker) |> # nolint: object_usage_linter.
     select(-filename) |>
     as_tibble()
 
-  mydf
+  my_df
 }
 
-matchutterances <- function(mydf) {
-  mynewdf <- mydf |>
+match_utterances <- function(my_df) {
+  # remove known unwanted matches (i.e. tsuzamen), then filter to regex
+  my_new_df <- my_df |>
+    filter_out(
+      str_detect(utterance, "\\btsuzamen\\b") # nolint: object_usage_linter.
+    ) |>
     filter(
-      str_detect(utterance, "\\b(oys|op|on|tsu|ayn|oyf|iber|avek|durkh|tsunoyf|unter|arop|arum|arayn)(\\w{2,}(n|t))\\b") # nolint: line_length_linter, object_usage_linter.
+      str_detect(utterance, "\\b(oys|op|on|tsu|ayn|oyf|iber|avek|durkh|tsunoyf|unter|arop|arum|arayn)(\\w{2,}(n|t))\\b") # nolint: line_length_linter
     )
 
-  mynewdf
+  my_new_df
 }
 
-matched <- matchutterances(cleanspeakers("data/pre/merged.csv"))
+matched <- match_utterances(clean_speakers("data/pre/merged.csv"))
 
 write_csv(matched, "data/pre/matched.csv", quote = "all")
