@@ -22,11 +22,15 @@ generate_work_csvs <- function(my_base_csv, num_rows, my_work_dir) {
     ) |>
     as_tibble()
 
-  # add all NULL columsn for semantic tags and aspect boolean
-  my_df <- my_df |>
-    mutate(verb_tag = NULL) |>
-    mutate(perfective = NULL)
 
+  # filter out any utterances with too little context
+  my_df <- my_df |>
+    filter_out(str_length(utterance) - str_length(prefix) - str_length(verb) < 50) # nolint: object_usage_linter, line_length_linter.
+
+  # add all NA columsn for semantic tags and aspect boolean
+  my_df <- my_df |>
+    mutate(verb_tag = NA) |>
+    mutate(perfective = NA)
 
   my_shuffled_df <- my_df[sample(seq_len(nrow(my_df))), ]
 
