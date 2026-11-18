@@ -44,4 +44,4 @@ generate_work_csvs <- function(my_base_csv, num_rows, my_work_dir) {
   })
 }
 
-generate_work_csvs("data/pre/matched.csv", 50, "data/work/active/")
+generate_work_csvs("data/pre/matched.csv", 50, "data/work/todo/")
