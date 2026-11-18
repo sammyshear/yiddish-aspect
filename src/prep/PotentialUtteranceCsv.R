@@ -28,6 +28,27 @@ clean_speakers <- function(my_csv) {
     ) |>
     mutate(filename = str_squish(filename))
 
+  # add immediately adjacent rows of utterances as context columns
+  my_df <- my_df |>
+    mutate(
+      speaker_role =
+        if_else(speaker == filename, "interviewee", "interviewer"), # nolint: object_usage_linter
+      .after = speaker
+    ) |>
+    mutate(
+      context_before_role = lag(speaker_role), # nolint: object_usage_linter.
+      context_before = lag(utterance), # nolint: object_usage_linter.
+      .by = filename,
+      .before = utterance
+    ) |>
+    mutate(
+      context_after = lead(utterance), # nolint: object_usage_linter.
+      context_after_role = lead(speaker_role), # nolint: object_usage_linter.
+      .by = filename,
+      .after = utterance
+    )
+
+
   my_df <- my_df |>
     rowwise() |>
     filter(filename == speaker) |> # nolint: object_usage_linter.
