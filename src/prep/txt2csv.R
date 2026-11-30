@@ -1,3 +1,4 @@
+here::i_am("src/prep/txt2csv.R")
 library(devtools)
 library(stringr)
 library(readr)
@@ -23,10 +24,10 @@ txt2csv <- function(my_dir, my_csv_filepath) {
       quote = ""
     )
 
-  my_txts_df <- bind_rows(my_txts)
+  my_txts_merged <- bind_rows(my_txts)
 
 
-  write_csv(my_txts_df, paste0(my_csv_filepath, ".csv"), quote = "all")
+  write_csv(my_txts_merged, paste0(my_csv_filepath, ".csv"), quote = "all")
   message(paste0(
     "Your CSV file is called ", paste0(my_csv_filepath, ".csv"),
     " and can be found in ", getwd()

@@ -1,36 +1,13 @@
+here::i_am("src/prep/GenerateWorkCsvs.R")
 library(dplyr)
 library(readr)
-library(stringr)
+
+source(here::here("src/prep/AnnotationExtras.R"), local = TRUE)
 
 generate_work_csvs <- function(my_base_csv, num_rows, my_work_dir) {
-  my_df <- read_csv(my_base_csv, col_types = "cc")
+  my_df <- read_csv(my_base_csv, col_types = "cccccc")
 
-  # add prefix and verb columns
-  my_df <- my_df |>
-    rowwise() |>
-    mutate(
-      prefix = str_match(
-        utterance, # nolint: object_usage_linter.
-        "\\b(oys|op|on|tsu|ayn|oyf|iber|avek|durkh|tsunoyf|unter|arop|arum|arayn)(\\w{2,}(n|t))\\b" # nolint: line_length_linter.
-      )[[2]]
-    ) |>
-    mutate(
-      verb = str_match(
-        utterance,
-        "\\b(oys|op|on|tsu|ayn|oyf|iber|avek|durkh|tsunoyf|unter|arop|arum|arayn)(\\w{2,}(n|t))\\b" # nolint: line_length_linter.
-      )[[3]]
-    ) |>
-    as_tibble()
-
-
-  # filter out any utterances with too little internal context
-  my_df <- my_df |>
-    filter_out(str_length(utterance) - str_length(prefix) - str_length(verb) < 30) # nolint: object_usage_linter, line_length_linter.
-
-  # add all NA columsn for semantic tags and aspect boolean
-  my_df <- my_df |>
-    mutate(verb_tag = NA) |>
-    mutate(perfective = NA)
+  my_df <- add_annotation_columns(my_df)
 
   my_shuffled_df <- my_df[sample(seq_len(nrow(my_df))), ]
 

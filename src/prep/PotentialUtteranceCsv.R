@@ -1,3 +1,4 @@
+here::i_am("src/prep/PotentialUtteranceCsv.R")
 library(stringr)
 library(dplyr)
 library(readr)
@@ -46,7 +47,8 @@ clean_speakers <- function(my_csv) {
       context_after_role = lead(speaker_role), # nolint: object_usage_linter.
       .by = filename,
       .after = utterance
-    )
+    ) |>
+    select(-speaker_role)
 
 
   my_df <- my_df |>
@@ -59,13 +61,13 @@ clean_speakers <- function(my_csv) {
 }
 
 match_utterances <- function(my_df) {
-  # remove known unwanted matches (i.e. tsuzamen), then filter to regex
+  # filter to regex, but remove known unwanted matches (i.e. tsuzamen)
   my_new_df <- my_df |>
+    filter(
+      str_detect(utterance, "\\b(oys|op|oyf|far|tse|der|tsu|ayn|ba)(\\w{2,}(n|t))\\b") # nolint: line_length_linter
+    ) |>
     filter_out(
       str_detect(utterance, "\\btsuzamen\\b") # nolint: object_usage_linter.
-    ) |>
-    filter(
-      str_detect(utterance, "\\b(oys|op|on|tsu|ayn|oyf|iber|avek|durkh|tsunoyf|unter|arop|arum|arayn)(\\w{2,}(n|t))\\b") # nolint: line_length_linter
     )
 
   my_new_df
