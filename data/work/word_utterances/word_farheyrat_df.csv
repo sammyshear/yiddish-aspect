@@ -1,5 +1,0 @@
-word,prefix,verb,speaker,context_before_role,context_before,utterance,context_after,context_after_role,match_index
-farheyrat,far,heyrat,Arie Gilinski,interviewer,in dem tsayt?,fun zibn un draysikstn yor. tsvey yor farheyrat geven.,tsvey yor.,interviewer,1
-farheyrat,far,heyrat,Mayer Abramovitch,interviewer,zey zaynen farheyrat?,"un beyde farheyrat. mayn tokhter iz farheyrat tsu a inzhenir,","un mayn zun iz farheyrat tsu a a meydele vos zi iz a pyanistke, a TEACHER, a TEACHER pyano,",interviewee,1
-farheyrat,far,heyrat,Mayer Abramovitch,interviewer,zey zaynen farheyrat?,"un beyde farheyrat. mayn tokhter iz farheyrat tsu a inzhenir,","un mayn zun iz farheyrat tsu a a meydele vos zi iz a pyanistke, a TEACHER, a TEACHER pyano,",interviewee,2
-farheyrat,far,heyrat,Mayer Abramovitch,interviewee,"un beyde farheyrat. mayn tokhter iz farheyrat tsu a inzhenir,","un mayn zun iz farheyrat tsu a a meydele vos zi iz a pyanistke, a TEACHER, a TEACHER pyano,","un zeyer fayne kinder, un zey hobn",interviewee,1

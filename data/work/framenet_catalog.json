@@ -291,6 +291,12 @@
       "category": "Violence"
     },
     {
+      "name": "Defending",
+      "id": "1330",
+      "definition": "A Defender responds to an Assailant's attack on a Victim by directly, and usually violently, countering it.\n\nSamantha stalwartly defended the gateway from the wraiths, crouching low over Stephen's prone form.",
+      "category": "Violence"
+    },
+    {
       "name": "Killing",
       "id": "590",
       "definition": "A Killer or Cause causes the death of the Victim.\n\nJohn drowned Martha.",
@@ -312,6 +318,12 @@
       "name": "Excreting",
       "id": "270",
       "definition": "An Excreter excretes Excreta.\n\nPrincipal Skinner burped on me.\n\nLenny and Karl pee three times a day.",
+      "category": "Bodily activities"
+    },
+    {
+      "name": "Rejuvenation",
+      "id": "1614",
+      "definition": "The action of an Agent or the occurrence of a Cause event returns an Entity to an earlier  state of vigor and strength.\n\nFalling prices and wireless connectivity have breathed new life into the PDA market. \n\n\nWhile Paul Reubens resuscitates his career, Pee-wee fans use the Web to keep the 'adventure' alive.\n\n\nAthens' democracy was unexpectedly reinvigorated by its great defeat.",
       "category": "Bodily activities"
     },
     {
@@ -354,6 +366,12 @@
       "name": "Hiding_objects",
       "id": "1673",
       "definition": "An Agent causes a Hidden_object to become perceptually inaccessible to potential perceivers by placing it in a Hiding_place or putting in place an Obstruction that screens the object.\n\nTherefore, as I passed the school, I hid the gun and holster in the mailbox\n\nGruenwald hid the money at a local garbage dump then retrieved it the following morning.\n\nIn later books Harry often tries to hide his scar with his hair.",
+      "category": "Perception and visibility"
+    },
+    {
+      "name": "Expectation",
+      "id": "26",
+      "definition": "Words in this frame have to do with a Cognizer believing that some Phenomenon will take place in the future.  Some words in the frame (e.g. foresee.v) indicate that the Phenomenon is asserted also to be true, while others do not.\n\nMichael expected Abby to demand examples.\nFrom the look on her face Michael expected that she would say she got the job.",
       "category": "Perception and visibility"
     },
     {
@@ -421,6 +439,18 @@
       "id": "1712",
       "definition": "An Experiencer has a particular emotional State, which may be described in terms of a specific Stimulus that provokes it, or a Topic which categorizes the kind of Stimulus. Rather than expressing the Experiencer directly, it may (metonymically) have in its place a particular Event (with participants who are Experiencers of the emotion) or an Expressor (a body-part of gesture which would give an indication of the Experiencer's state to an external observer).",
       "category": "Emotions"
+    },
+    {
+      "name": "Intentional_deception",
+      "id": "2570",
+      "definition": "A Deceiver performs some action so that the Victim ends up with an incorrect understanding about some Topic.  The Means may be via communication, perceptual obscuration, or merely performing an action that the Victim will draw incorrect conclusions from.\nThe government deceived the public last year about the existence of evidence in several corruption trials.\nI can't believe they fooled me with that old trick.\n",
+      "category": "Communication and teaching"
+    },
+    {
+      "name": "Come_together",
+      "id": "730",
+      "definition": "In this frame a group of Individuals meet to form a Configuration. The Individuals or the Configuration may be expressed as the external argument of the predicates in this frame. In this frame, it is ambiguous whether or not the Individuals intentionally come together.  In an alternative construal, a grammatically more prominent Party_1 congregates with a Party_2, expressed as an oblique phrase. If this asymmetric construal is chosen, Purpose relates only to Party_1.\nThe congregating happens in a certain Place and at a certain Time.\nThe crowd came together in the courtyard.\nThe architects amassed in the lobby.",
+      "category": "Communication and teaching"
     },
     {
       "name": "Affirm_or_deny",
