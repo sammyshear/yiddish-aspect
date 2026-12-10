@@ -150,7 +150,7 @@ write_inheritance_heatmaps <- function(correspondences, families, plot_dir) {
         labs(title = titles[[name]], subtitle = "No completed word annotations in this subset.") +
         theme_void()
     }
-    ggsave(file.path(plot_dir, paste0("inheritance_", name, "_plot.png")), plot,
+    ggsave(file.path(plot_dir, paste0("inheritance_", name, "_plot.eps")), plot,
            width = max(8, 1.8 + length(families)), height = max(4, 2.7 + 0.27 * nrow(prefix_totals)))
   }
 }
@@ -299,7 +299,7 @@ write_annotation_plots <- function(
               perfective_and_uncertain = "Bespoke categories including uncertain words")
   summaries <- setNames(lapply(names(subsets), function(name) {
     counts <- with(subsets[[name]], table(prefix, category))
-    plot_and_sum(counts, file.path(plot_dir, paste0(name, "_plot.png")), titles[[name]])
+    plot_and_sum(counts, file.path(plot_dir, paste0(name, "_plot.eps")), titles[[name]])
   }), names(subsets))
   write_statistics_tables(summaries, table_dir)
   write_coverage_table(annotations$words, table_dir)
