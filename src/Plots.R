@@ -86,7 +86,7 @@ plot_and_sum <- function(counts, plot_path, title) {
           axis.title.x.top = element_text(margin = margin(b = 8)),
           axis.text.x = element_text(size = 9, lineheight = 0.95, margin = margin(b = 6))) +
     labs(
-      title = title, subtitle = subtitle, x = "FrameNet category", y = NULL,
+      title = title, subtitle = subtitle, x = "Category", y = NULL,
       caption = paste(
         "Tiles show word counts.",
         if (length(totals) == 1L) "Grey indicates no other-prefix comparison." else ""
@@ -295,8 +295,8 @@ write_annotation_plots <- function(
     perfective = filter(data, perfective == "TRUE"),
     perfective_and_uncertain = data
   )
-  titles <- c(perfective = "FrameNet categories among perfective words",
-              perfective_and_uncertain = "FrameNet categories including uncertain words")
+  titles <- c(perfective = "Bespoke categories among perfective words",
+              perfective_and_uncertain = "Bespoke categories including uncertain words")
   summaries <- setNames(lapply(names(subsets), function(name) {
     counts <- with(subsets[[name]], table(prefix, category))
     plot_and_sum(counts, file.path(plot_dir, paste0(name, "_plot.png")), titles[[name]])
