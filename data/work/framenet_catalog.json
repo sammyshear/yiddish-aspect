@@ -441,6 +441,12 @@
       "category": "Emotions"
     },
     {
+      "name": "Desiring",
+      "id": "366",
+      "definition": "The Experiencer is the person (or sentient being) who wishes for the Event to occur.",
+      "category": "Emotions"
+    },
+    {
       "name": "Intentional_deception",
       "id": "2570",
       "definition": "A Deceiver performs some action so that the Victim ends up with an incorrect understanding about some Topic.  The Means may be via communication, perceptual obscuration, or merely performing an action that the Victim will draw incorrect conclusions from.\nThe government deceived the public last year about the existence of evidence in several corruption trials.\nI can't believe they fooled me with that old trick.\n",
