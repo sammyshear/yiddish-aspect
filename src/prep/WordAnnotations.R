@@ -1,10 +1,13 @@
 here::i_am("src/prep/WordAnnotations.R")
+library(readr)
+library(stringr)
+library(tibble)
 source(here::here("src/prep/AnnotationExtras.R"), local = TRUE)
 
 read_annotation_csv <- function(path, columns) {
-  data <- readr::read_csv(path, col_types = readr::cols(.default = "c"),
+  data <- read_csv(path, col_types = cols(.default = "c"),
                           na = "", trim_ws = FALSE, show_col_types = FALSE)
-  readr::stop_for_problems(data)
+  stop_for_problems(data)
   missing <- setdiff(columns, names(data))
   if (length(missing)) {
     stop(basename(path), " is missing columns: ", paste(missing, collapse = ", "))
@@ -19,7 +22,7 @@ match_columns <- c(word_columns, utterance_columns, "match_index")
 
 check_word_keys <- function(words) {
   if (anyNA(words[word_columns]) ||
-      any(!stringr::str_detect(words$word, "^\\w+$")) ||
+      any(!str_detect(words$word, "^\\w+$")) ||
       any(words$word != paste0(words$prefix, words$verb)) ||
       anyDuplicated(words$word)) {
     stop("Word keys must be unique spellings with a consistent prefix and verb. Resolve the export before annotating.")
@@ -51,8 +54,8 @@ word_examples <- function(inputs, word) {
   if (is.null(matches)) {
     path <- file.path(inputs$work, "word_utterances", paste0("word_", word, "_df.csv"))
     matches <- read_annotation_csv(path, match_columns)
-    matches$match_index <- readr::parse_integer(matches$match_index)
-    readr::stop_for_problems(matches$match_index)
+    matches$match_index <- parse_integer(matches$match_index)
+    stop_for_problems(matches$match_index)
     if (anyNA(matches$match_index) || any(matches$match_index < 1L)) {
       stop("Invalid match positions in ", path)
     }
@@ -70,7 +73,7 @@ annotation_columns <- c("word", "frame_id", "perfective", "status", "note")
 
 read_word_annotations <- function(path) {
   if (!file.exists(path)) {
-    return(tibble::as_tibble(setNames(rep(list(character()), length(annotation_columns)),
+    return(as_tibble(setNames(rep(list(character()), length(annotation_columns)),
                                      annotation_columns)))
   }
   rows <- read_annotation_csv(path, annotation_columns)[annotation_columns]
@@ -101,7 +104,7 @@ save_word_annotation <- function(path, row, original) {
   updated <- bind_rows(current[current$word != row$word, , drop = FALSE], row)
   temp <- tempfile(".annotations-", tmpdir = dirname(path))
   on.exit(unlink(temp), add = TRUE)
-  readr::write_csv(updated, temp, na = "")
+  write_csv(updated, temp, na = "")
   if (!file.rename(temp, path)) stop("Could not replace ", path)
   updated
 }

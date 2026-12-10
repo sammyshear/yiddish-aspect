@@ -147,12 +147,6 @@
       "category": "Existence and physical change"
     },
     {
-      "name": "Ontogeny",
-      "id": "2693",
-      "definition": "An Entity develops from a Prior_state to a Post_state. The Entity can also be represented by an entity-denoting adjective which is labeled Domain as shown in the first example below. NOTE: This frame is not intended for the evolution of an entire species, but rather the development of a single organism.\n\nYesterday we learned about neural development.\n\nSherman studies nervous system development in toddlers.\n\nThe researchers were studying the development of hair cells.\n\nThis small bud will grow into a flower someday soon.",
-      "category": "Existence and physical change"
-    },
-    {
       "name": "Separating",
       "id": "15",
       "definition": "These words refer to separating a Whole into Parts, or separating one part from another. The separation is made by an Agent or Cause and may be made on the basis of some Criterion.\n\nI divided the class into groups in alphabetical order .",
@@ -312,49 +306,55 @@
       "name": "Being_pregnant",
       "id": "2921",
       "definition": "This frame describes the experience of expecting and bearing a child, from the perspective of the parent(s).",
-      "category": "Bodily activities"
+      "category": "Bodily processes"
     },
     {
       "name": "Excreting",
       "id": "270",
       "definition": "An Excreter excretes Excreta.\n\nPrincipal Skinner burped on me.\n\nLenny and Karl pee three times a day.",
-      "category": "Bodily activities"
-    },
-    {
-      "name": "Rejuvenation",
-      "id": "1614",
-      "definition": "The action of an Agent or the occurrence of a Cause event returns an Entity to an earlier  state of vigor and strength.\n\nFalling prices and wireless connectivity have breathed new life into the PDA market. \n\n\nWhile Paul Reubens resuscitates his career, Pee-wee fans use the Web to keep the 'adventure' alive.\n\n\nAthens' democracy was unexpectedly reinvigorated by its great defeat.",
-      "category": "Bodily activities"
+      "category": "Bodily processes"
     },
     {
       "name": "Grooming",
       "id": "159",
       "definition": "In this frame, an Agent engages in personal body care by grooming either a Patient or a Body_part. An Instrument can be used in this process as well as a Medium.\n\nShe washed the baby.",
-      "category": "Bodily activities"
+      "category": "Bodily processes"
     },
     {
       "name": "Ingestion",
       "id": "263",
       "definition": "An Ingestor consumes food or drink (Ingestibles), which entails putting the Ingestibles in the mouth for delivery to the digestive system. This may include the use of an Instrument. Sentences that describe the provision of food to others are NOT included in this frame.\n\nThe wolves devoured the carcass completely.",
-      "category": "Bodily activities"
+      "category": "Bodily processes"
+    },
+    {
+      "name": "Ontogeny",
+      "id": "2693",
+      "definition": "An Entity develops from a Prior_state to a Post_state. The Entity can also be represented by an entity-denoting adjective which is labeled Domain as shown in the first example below. NOTE: This frame is not intended for the evolution of an entire species, but rather the development of a single organism.\n\nYesterday we learned about neural development.\n\nSherman studies nervous system development in toddlers.\n\nThe researchers were studying the development of hair cells.\n\nThis small bud will grow into a flower someday soon.",
+      "category": "Bodily processes"
     },
     {
       "name": "Recovery",
       "id": "51",
       "definition": "These words describe the recovery or healing of a Patient from an Affliction without reference to the influence of any Treatment or Healer (see the Cure frame).\n\nMy injuries had not yet completely healed.\n\nHenley MP Michael Heseltine, recovering from a heart attack got a very public get well card.",
-      "category": "Bodily activities"
+      "category": "Bodily processes"
+    },
+    {
+      "name": "Rejuvenation",
+      "id": "1614",
+      "definition": "The action of an Agent or the occurrence of a Cause event returns an Entity to an earlier  state of vigor and strength.\n\nFalling prices and wireless connectivity have breathed new life into the PDA market. \n\n\nWhile Paul Reubens resuscitates his career, Pee-wee fans use the Web to keep the 'adventure' alive.\n\n\nAthens' democracy was unexpectedly reinvigorated by its great defeat.",
+      "category": "Bodily processes"
     },
     {
       "name": "Sleep",
       "id": "264",
       "definition": "The Sleeper stays in an altered state of consciousness with greatly reduced external awareness.\n\nWe slept.",
-      "category": "Bodily activities"
+      "category": "Bodily processes"
     },
     {
       "name": "Waking_up",
       "id": "295",
       "definition": "A Sleeper transitions from a state of consciousness where they are largely unaware of their environment to a wakeful state.\n\nWilliam awoke from a dream.",
-      "category": "Bodily activities"
+      "category": "Bodily processes"
     },
     {
       "name": "Cause_to_perceive",
@@ -363,15 +363,15 @@
       "category": "Perception and visibility"
     },
     {
-      "name": "Hiding_objects",
-      "id": "1673",
-      "definition": "An Agent causes a Hidden_object to become perceptually inaccessible to potential perceivers by placing it in a Hiding_place or putting in place an Obstruction that screens the object.\n\nTherefore, as I passed the school, I hid the gun and holster in the mailbox\n\nGruenwald hid the money at a local garbage dump then retrieved it the following morning.\n\nIn later books Harry often tries to hide his scar with his hair.",
-      "category": "Perception and visibility"
-    },
-    {
       "name": "Expectation",
       "id": "26",
       "definition": "Words in this frame have to do with a Cognizer believing that some Phenomenon will take place in the future.  Some words in the frame (e.g. foresee.v) indicate that the Phenomenon is asserted also to be true, while others do not.\n\nMichael expected Abby to demand examples.\nFrom the look on her face Michael expected that she would say she got the job.",
+      "category": "Perception and visibility"
+    },
+    {
+      "name": "Hiding_objects",
+      "id": "1673",
+      "definition": "An Agent causes a Hidden_object to become perceptually inaccessible to potential perceivers by placing it in a Hiding_place or putting in place an Obstruction that screens the object.\n\nTherefore, as I passed the school, I hid the gun and holster in the mailbox\n\nGruenwald hid the money at a local garbage dump then retrieved it the following morning.\n\nIn later books Harry often tries to hide his scar with his hair.",
       "category": "Perception and visibility"
     },
     {
@@ -435,33 +435,27 @@
       "category": "Emotions"
     },
     {
-      "name": "Emotions",
-      "id": "1712",
-      "definition": "An Experiencer has a particular emotional State, which may be described in terms of a specific Stimulus that provokes it, or a Topic which categorizes the kind of Stimulus. Rather than expressing the Experiencer directly, it may (metonymically) have in its place a particular Event (with participants who are Experiencers of the emotion) or an Expressor (a body-part of gesture which would give an indication of the Experiencer's state to an external observer).",
-      "category": "Emotions"
-    },
-    {
       "name": "Desiring",
       "id": "366",
       "definition": "The Experiencer is the person (or sentient being) who wishes for the Event to occur.",
       "category": "Emotions"
     },
     {
-      "name": "Intentional_deception",
-      "id": "2570",
-      "definition": "A Deceiver performs some action so that the Victim ends up with an incorrect understanding about some Topic.  The Means may be via communication, perceptual obscuration, or merely performing an action that the Victim will draw incorrect conclusions from.\nThe government deceived the public last year about the existence of evidence in several corruption trials.\nI can't believe they fooled me with that old trick.\n",
+      "name": "Emotions",
+      "id": "1712",
+      "definition": "An Experiencer has a particular emotional State, which may be described in terms of a specific Stimulus that provokes it, or a Topic which categorizes the kind of Stimulus. Rather than expressing the Experiencer directly, it may (metonymically) have in its place a particular Event (with participants who are Experiencers of the emotion) or an Expressor (a body-part of gesture which would give an indication of the Experiencer's state to an external observer).",
+      "category": "Emotions"
+    },
+    {
+      "name": "Affirm_or_deny",
+      "id": "2974",
+      "definition": "A Speaker uses language to affirm or deny the truth of a Message to some Addressee. Instead of (or in addition to) a Speaker, a Medium may also be mentioned. Likewise, a Topic may be stated instead of a Message.\n\nShe affirmed her loyalty to the cause.\n\nHe denied that he had ever believed in the existence of God.\n\nBBC News confirmed the story about the refugees.",
       "category": "Communication and teaching"
     },
     {
       "name": "Come_together",
       "id": "730",
       "definition": "In this frame a group of Individuals meet to form a Configuration. The Individuals or the Configuration may be expressed as the external argument of the predicates in this frame. In this frame, it is ambiguous whether or not the Individuals intentionally come together.  In an alternative construal, a grammatically more prominent Party_1 congregates with a Party_2, expressed as an oblique phrase. If this asymmetric construal is chosen, Purpose relates only to Party_1.\nThe congregating happens in a certain Place and at a certain Time.\nThe crowd came together in the courtyard.\nThe architects amassed in the lobby.",
-      "category": "Communication and teaching"
-    },
-    {
-      "name": "Affirm_or_deny",
-      "id": "2974",
-      "definition": "A Speaker uses language to affirm or deny the truth of a Message to some Addressee. Instead of (or in addition to) a Speaker, a Medium may also be mentioned. Likewise, a Topic may be stated instead of a Message.\n\nShe affirmed her loyalty to the cause.\n\nHe denied that he had ever believed in the existence of God.\n\nBBC News confirmed the story about the refugees.",
       "category": "Communication and teaching"
     },
     {
@@ -474,6 +468,12 @@
       "name": "Education_teaching",
       "id": "111",
       "definition": "This frame contains words referring to teaching and the participants in teaching. A Student comes to learn either about a Subject; a Skill; a Precept; or a Fact as a result of instruction by a Teacher.\n\nSome of the nouns (schoolmaster, -mistress) in this frame refer to administrative positions and do not take relevant frame elements; these will be moved.\n\nDad taught me that if you work hard, you will be OK - no matter what happens.\n\nWhat Our Cat taught Me About Marketing!\n\nFor two years she taught me French\n\nMom and Dad taught me not to bullshit, because it always\ncame back to bite me in the ass, without fail.\n\nA young swiss girl up in a swiss chalet taught me how to yodel.\n\nYoung Murdock later met a blind martial arts master known as Stick, who taught him how to use his augmented senses and trained him as a fighter.\n\nMaria, a woman studying to be a nun is sent from her convent to be the governess of the seven children of a widowed naval captain\n\nFrame-Element relations:\n\nSeveral Frame element relations hold in this frame. There is a core-set {Material, Teacher} (possibly also including Institution); these FE's can fill the subject slot of the teach-type verbs.\nThere is another core-set {Precept, Subject, Skill, Fact, Role} to do with what is learnt. In addition, the FE Qualification may occur with Subject and Role\n\nMy sister is studying for a maths degree to be a teacher\n\nShe's studying maths to be a teacher .\n\nPhrases expressing Qualification also very often include information about the Subject (see below), which is to be annotated on the second layer.\n\nBill is studying for a BS in physics/a maths degree.\n\nBill is studying for a BS in physics/a maths degree.",
+      "category": "Communication and teaching"
+    },
+    {
+      "name": "Intentional_deception",
+      "id": "2570",
+      "definition": "A Deceiver performs some action so that the Victim ends up with an incorrect understanding about some Topic.  The Means may be via communication, perceptual obscuration, or merely performing an action that the Victim will draw incorrect conclusions from.\nThe government deceived the public last year about the existence of evidence in several corruption trials.\nI can't believe they fooled me with that old trick.\n",
       "category": "Communication and teaching"
     },
     {

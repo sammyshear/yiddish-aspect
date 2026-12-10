@@ -1,0 +1,321 @@
+subset,prefix,family,n,relation,count,share,other_n,other_count,other_share,difference,contributing_frames
+perfective,arayn,Self_motion,2,Inheritance,1,0.5,109,5,0.045871559633027525,0.4541284403669725,Self_motion (1)
+perfective,arop,Self_motion,1,Inheritance,0,0,110,6,0.05454545454545454,-0.05454545454545454,
+perfective,avek,Self_motion,1,Inheritance,0,0,110,6,0.05454545454545454,-0.05454545454545454,
+perfective,ba,Self_motion,2,Inheritance,0,0,109,6,0.05504587155963303,-0.05504587155963303,
+perfective,der,Self_motion,5,Inheritance,0,0,106,6,0.05660377358490566,-0.05660377358490566,
+perfective,far,Self_motion,11,Inheritance,0,0,100,6,0.06,-0.06,
+perfective,iber,Self_motion,4,Inheritance,1,0.25,107,5,0.04672897196261682,0.20327102803738317,Self_motion (1)
+perfective,on,Self_motion,13,Inheritance,2,0.15384615384615385,98,4,0.04081632653061224,0.11302982731554162,Self_motion (2)
+perfective,op,Self_motion,14,Inheritance,1,0.07142857142857142,97,5,0.05154639175257732,0.019882179675994108,Self_motion (1)
+perfective,oyf,Self_motion,10,Inheritance,0,0,101,6,0.0594059405940594,-0.0594059405940594,
+perfective,oys,Self_motion,29,Inheritance,0,0,82,6,0.07317073170731707,-0.07317073170731707,
+perfective,tse,Self_motion,8,Inheritance,0,0,103,6,0.05825242718446602,-0.05825242718446602,
+perfective,tsu,Self_motion,10,Inheritance,1,0.1,101,5,0.04950495049504951,0.0504950495049505,Self_motion (1)
+perfective,unter,Self_motion,1,Inheritance,0,0,110,6,0.05454545454545454,-0.05454545454545454,
+perfective,arayn,Cause_motion,2,Inheritance,0,0,109,2,0.01834862385321101,-0.01834862385321101,
+perfective,arop,Cause_motion,1,Inheritance,0,0,110,2,0.01818181818181818,-0.01818181818181818,
+perfective,avek,Cause_motion,1,Inheritance,0,0,110,2,0.01818181818181818,-0.01818181818181818,
+perfective,ba,Cause_motion,2,Inheritance,0,0,109,2,0.01834862385321101,-0.01834862385321101,
+perfective,der,Cause_motion,5,Inheritance,1,0.2,106,1,0.009433962264150943,0.19056603773584907,Cause_motion (1)
+perfective,far,Cause_motion,11,Inheritance,1,0.09090909090909091,100,1,0.01,0.08090909090909092,Cause_motion (1)
+perfective,iber,Cause_motion,4,Inheritance,0,0,107,2,0.018691588785046728,-0.018691588785046728,
+perfective,on,Cause_motion,13,Inheritance,0,0,98,2,0.02040816326530612,-0.02040816326530612,
+perfective,op,Cause_motion,14,Inheritance,0,0,97,2,0.020618556701030927,-0.020618556701030927,
+perfective,oyf,Cause_motion,10,Inheritance,0,0,101,2,0.019801980198019802,-0.019801980198019802,
+perfective,oys,Cause_motion,29,Inheritance,0,0,82,2,0.024390243902439025,-0.024390243902439025,
+perfective,tse,Cause_motion,8,Inheritance,0,0,103,2,0.019417475728155338,-0.019417475728155338,
+perfective,tsu,Cause_motion,10,Inheritance,0,0,101,2,0.019801980198019802,-0.019801980198019802,
+perfective,unter,Cause_motion,1,Inheritance,0,0,110,2,0.01818181818181818,-0.01818181818181818,
+perfective,arayn,Transitive_action,2,Inheritance,0,0,109,58,0.5321100917431193,-0.5321100917431193,
+perfective,arop,Transitive_action,1,Inheritance,0,0,110,58,0.5272727272727272,-0.5272727272727272,
+perfective,avek,Transitive_action,1,Inheritance,1,1,110,57,0.5181818181818182,0.4818181818181818,Attack (1)
+perfective,ba,Transitive_action,2,Inheritance,2,1,109,56,0.5137614678899083,0.4862385321100917,Creating (1); Using (1)
+perfective,der,Transitive_action,5,Inheritance,2,0.4,106,56,0.5283018867924528,-0.1283018867924528,Attack (1); Cause_motion (1)
+perfective,far,Transitive_action,11,Inheritance,8,0.7272727272727273,100,50,0.5,0.2272727272727273,Destroying (2); Cause_motion (1); Creating (1); Cutting (1); Dispersal (1); Inhibit_movement (1); Soaking (1)
+perfective,iber,Transitive_action,4,Inheritance,0,0,107,58,0.5420560747663551,-0.5420560747663551,
+perfective,on,Transitive_action,13,Inheritance,7,0.5384615384615384,98,51,0.5204081632653061,0.01805337519623229,Cause_temperature_change (2); Dispersal (2); Setting_fire (2); Communication (1)
+perfective,op,Transitive_action,14,Inheritance,6,0.42857142857142855,97,52,0.5360824742268041,-0.10751104565537556,Cutting (2); Taking (2); Grooming (1); Separating (1)
+perfective,oyf,Transitive_action,10,Inheritance,7,0.7,101,51,0.504950495049505,0.195049504950495,Taking (2); Cause_to_fragment (1); Communication (1); Creating (1); Grooming (1); Killing (1)
+perfective,oys,Transitive_action,29,Inheritance,9,0.3103448275862069,82,49,0.5975609756097561,-0.28721614802354917,Grooming (2); Taking (2); Communication (1); Creating (1); Cutting (1); Education_teaching (1); Grinding (1)
+perfective,tse,Transitive_action,8,Inheritance,8,1,103,50,0.4854368932038835,0.5145631067961165,Attack (4); Cause_to_fragment (2); Dispersal (1); Separating (1)
+perfective,tsu,Transitive_action,10,Inheritance,7,0.7,101,51,0.504950495049505,0.195049504950495,Taking (5); Attack (1); Creating (1)
+perfective,unter,Transitive_action,1,Inheritance,1,1,110,57,0.5181818181818182,0.4818181818181818,Setting_fire (1)
+perfective,arayn,State,2,Inheritance,0,0,109,16,0.14678899082568808,-0.14678899082568808,
+perfective,arop,State,1,Inheritance,0,0,110,16,0.14545454545454545,-0.14545454545454545,
+perfective,avek,State,1,Inheritance,0,0,110,16,0.14545454545454545,-0.14545454545454545,
+perfective,ba,State,2,Inheritance,0,0,109,16,0.14678899082568808,-0.14678899082568808,
+perfective,der,State,5,Inheritance,0,0,106,16,0.1509433962264151,-0.1509433962264151,
+perfective,far,State,11,Inheritance,0,0,100,16,0.16,-0.16,
+perfective,iber,State,4,Inheritance,2,0.5,107,14,0.1308411214953271,0.3691588785046729,Dead_or_alive (2)
+perfective,on,State,13,Inheritance,0,0,98,16,0.16326530612244897,-0.16326530612244897,
+perfective,op,State,14,Inheritance,3,0.21428571428571427,97,13,0.13402061855670103,0.08026509572901325,Posture (3)
+perfective,oyf,State,10,Inheritance,1,0.1,101,15,0.1485148514851485,-0.0485148514851485,Posture (1)
+perfective,oys,State,29,Inheritance,9,0.3103448275862069,82,7,0.08536585365853659,0.2249789739276703,Posture (5); Dead_or_alive (2); State (2)
+perfective,tse,State,8,Inheritance,0,0,103,16,0.1553398058252427,-0.1553398058252427,
+perfective,tsu,State,10,Inheritance,1,0.1,101,15,0.1485148514851485,-0.0485148514851485,Posture (1)
+perfective,unter,State,1,Inheritance,0,0,110,16,0.14545454545454545,-0.14545454545454545,
+perfective,arayn,Getting,2,Inheritance,0,0,109,12,0.11009174311926606,-0.11009174311926606,
+perfective,arop,Getting,1,Inheritance,0,0,110,12,0.10909090909090909,-0.10909090909090909,
+perfective,avek,Getting,1,Inheritance,0,0,110,12,0.10909090909090909,-0.10909090909090909,
+perfective,ba,Getting,2,Inheritance,0,0,109,12,0.11009174311926606,-0.11009174311926606,
+perfective,der,Getting,5,Inheritance,0,0,106,12,0.11320754716981132,-0.11320754716981132,
+perfective,far,Getting,11,Inheritance,0,0,100,12,0.12,-0.12,
+perfective,iber,Getting,4,Inheritance,0,0,107,12,0.11214953271028037,-0.11214953271028037,
+perfective,on,Getting,13,Inheritance,0,0,98,12,0.12244897959183673,-0.12244897959183673,
+perfective,op,Getting,14,Inheritance,2,0.14285714285714285,97,10,0.10309278350515463,0.039764359351988215,Taking (2)
+perfective,oyf,Getting,10,Inheritance,2,0.2,101,10,0.09900990099009901,0.100990099009901,Taking (2)
+perfective,oys,Getting,29,Inheritance,3,0.10344827586206896,82,9,0.10975609756097561,-0.006307821698906646,Taking (2); Commerce_buy (1)
+perfective,tse,Getting,8,Inheritance,0,0,103,12,0.11650485436893204,-0.11650485436893204,
+perfective,tsu,Getting,10,Inheritance,5,0.5,101,7,0.06930693069306931,0.4306930693069307,Taking (5)
+perfective,unter,Getting,1,Inheritance,0,0,110,12,0.10909090909090909,-0.10909090909090909,
+perfective,arayn,Giving,2,Inheritance,0,0,109,1,0.009174311926605505,-0.009174311926605505,
+perfective,arop,Giving,1,Inheritance,0,0,110,1,0.00909090909090909,-0.00909090909090909,
+perfective,avek,Giving,1,Inheritance,0,0,110,1,0.00909090909090909,-0.00909090909090909,
+perfective,ba,Giving,2,Inheritance,0,0,109,1,0.009174311926605505,-0.009174311926605505,
+perfective,der,Giving,5,Inheritance,0,0,106,1,0.009433962264150943,-0.009433962264150943,
+perfective,far,Giving,11,Inheritance,0,0,100,1,0.01,-0.01,
+perfective,iber,Giving,4,Inheritance,0,0,107,1,0.009345794392523364,-0.009345794392523364,
+perfective,on,Giving,13,Inheritance,0,0,98,1,0.01020408163265306,-0.01020408163265306,
+perfective,op,Giving,14,Inheritance,1,0.07142857142857142,97,0,0,0.07142857142857142,Giving (1)
+perfective,oyf,Giving,10,Inheritance,0,0,101,1,0.009900990099009901,-0.009900990099009901,
+perfective,oys,Giving,29,Inheritance,0,0,82,1,0.012195121951219513,-0.012195121951219513,
+perfective,tse,Giving,8,Inheritance,0,0,103,1,0.009708737864077669,-0.009708737864077669,
+perfective,tsu,Giving,10,Inheritance,0,0,101,1,0.009900990099009901,-0.009900990099009901,
+perfective,unter,Giving,1,Inheritance,0,0,110,1,0.00909090909090909,-0.00909090909090909,
+perfective,arayn,Perception,2,Inheritance,0,0,109,0,0,0,
+perfective,arop,Perception,1,Inheritance,0,0,110,0,0,0,
+perfective,avek,Perception,1,Inheritance,0,0,110,0,0,0,
+perfective,ba,Perception,2,Inheritance,0,0,109,0,0,0,
+perfective,der,Perception,5,Inheritance,0,0,106,0,0,0,
+perfective,far,Perception,11,Inheritance,0,0,100,0,0,0,
+perfective,iber,Perception,4,Inheritance,0,0,107,0,0,0,
+perfective,on,Perception,13,Inheritance,0,0,98,0,0,0,
+perfective,op,Perception,14,Inheritance,0,0,97,0,0,0,
+perfective,oyf,Perception,10,Inheritance,0,0,101,0,0,0,
+perfective,oys,Perception,29,Inheritance,0,0,82,0,0,0,
+perfective,tse,Perception,8,Inheritance,0,0,103,0,0,0,
+perfective,tsu,Perception,10,Inheritance,0,0,101,0,0,0,
+perfective,unter,Perception,1,Inheritance,0,0,110,0,0,0,
+perfective,arayn,Communication,2,Inheritance,0,0,109,3,0.027522935779816515,-0.027522935779816515,
+perfective,arop,Communication,1,Inheritance,0,0,110,3,0.02727272727272727,-0.02727272727272727,
+perfective,avek,Communication,1,Inheritance,0,0,110,3,0.02727272727272727,-0.02727272727272727,
+perfective,ba,Communication,2,Inheritance,0,0,109,3,0.027522935779816515,-0.027522935779816515,
+perfective,der,Communication,5,Inheritance,0,0,106,3,0.02830188679245283,-0.02830188679245283,
+perfective,far,Communication,11,Inheritance,0,0,100,3,0.03,-0.03,
+perfective,iber,Communication,4,Inheritance,0,0,107,3,0.028037383177570093,-0.028037383177570093,
+perfective,on,Communication,13,Inheritance,1,0.07692307692307693,98,2,0.02040816326530612,0.05651491365777081,Communication (1)
+perfective,op,Communication,14,Inheritance,0,0,97,3,0.030927835051546393,-0.030927835051546393,
+perfective,oyf,Communication,10,Inheritance,1,0.1,101,2,0.019801980198019802,0.0801980198019802,Communication (1)
+perfective,oys,Communication,29,Inheritance,1,0.034482758620689655,82,2,0.024390243902439025,0.01009251471825063,Communication (1)
+perfective,tse,Communication,8,Inheritance,0,0,103,3,0.02912621359223301,-0.02912621359223301,
+perfective,tsu,Communication,10,Inheritance,0,0,101,3,0.0297029702970297,-0.0297029702970297,
+perfective,unter,Communication,1,Inheritance,0,0,110,3,0.02727272727272727,-0.02727272727272727,
+perfective,arayn,Cogitation,2,Inheritance,0,0,109,1,0.009174311926605505,-0.009174311926605505,
+perfective,arop,Cogitation,1,Inheritance,0,0,110,1,0.00909090909090909,-0.00909090909090909,
+perfective,avek,Cogitation,1,Inheritance,0,0,110,1,0.00909090909090909,-0.00909090909090909,
+perfective,ba,Cogitation,2,Inheritance,0,0,109,1,0.009174311926605505,-0.009174311926605505,
+perfective,der,Cogitation,5,Inheritance,0,0,106,1,0.009433962264150943,-0.009433962264150943,
+perfective,far,Cogitation,11,Inheritance,0,0,100,1,0.01,-0.01,
+perfective,iber,Cogitation,4,Inheritance,0,0,107,1,0.009345794392523364,-0.009345794392523364,
+perfective,on,Cogitation,13,Inheritance,0,0,98,1,0.01020408163265306,-0.01020408163265306,
+perfective,op,Cogitation,14,Inheritance,0,0,97,1,0.010309278350515464,-0.010309278350515464,
+perfective,oyf,Cogitation,10,Inheritance,0,0,101,1,0.009900990099009901,-0.009900990099009901,
+perfective,oys,Cogitation,29,Inheritance,1,0.034482758620689655,82,0,0,0.034482758620689655,Cogitation (1)
+perfective,tse,Cogitation,8,Inheritance,0,0,103,1,0.009708737864077669,-0.009708737864077669,
+perfective,tsu,Cogitation,10,Inheritance,0,0,101,1,0.009900990099009901,-0.009900990099009901,
+perfective,unter,Cogitation,1,Inheritance,0,0,110,1,0.00909090909090909,-0.00909090909090909,
+perfective,arayn,Emotions,2,Inheritance,0,0,109,0,0,0,
+perfective,arop,Emotions,1,Inheritance,0,0,110,0,0,0,
+perfective,avek,Emotions,1,Inheritance,0,0,110,0,0,0,
+perfective,ba,Emotions,2,Inheritance,0,0,109,0,0,0,
+perfective,der,Emotions,5,Inheritance,0,0,106,0,0,0,
+perfective,far,Emotions,11,Inheritance,0,0,100,0,0,0,
+perfective,iber,Emotions,4,Inheritance,0,0,107,0,0,0,
+perfective,on,Emotions,13,Inheritance,0,0,98,0,0,0,
+perfective,op,Emotions,14,Inheritance,0,0,97,0,0,0,
+perfective,oyf,Emotions,10,Inheritance,0,0,101,0,0,0,
+perfective,oys,Emotions,29,Inheritance,0,0,82,0,0,0,
+perfective,tse,Emotions,8,Inheritance,0,0,103,0,0,0,
+perfective,tsu,Emotions,10,Inheritance,0,0,101,0,0,0,
+perfective,unter,Emotions,1,Inheritance,0,0,110,0,0,0,
+perfective_and_uncertain,ant,Self_motion,1,Inheritance,1,1,236,28,0.11864406779661017,0.8813559322033898,Self_motion (1)
+perfective_and_uncertain,arayn,Self_motion,16,Inheritance,6,0.375,221,23,0.10407239819004525,0.27092760180995473,Self_motion (6)
+perfective_and_uncertain,arop,Self_motion,7,Inheritance,2,0.2857142857142857,230,27,0.11739130434782609,0.16832298136645962,Self_motion (2)
+perfective_and_uncertain,arum,Self_motion,5,Inheritance,2,0.4,232,27,0.11637931034482758,0.28362068965517245,Self_motion (2)
+perfective_and_uncertain,avek,Self_motion,9,Inheritance,2,0.2222222222222222,228,27,0.11842105263157894,0.10380116959064327,Cotheme (1); Self_motion (1)
+perfective_and_uncertain,ayn,Self_motion,4,Inheritance,0,0,233,29,0.12446351931330472,-0.12446351931330472,
+perfective_and_uncertain,ba,Self_motion,7,Inheritance,0,0,230,29,0.12608695652173912,-0.12608695652173912,
+perfective_and_uncertain,der,Self_motion,12,Inheritance,1,0.08333333333333333,225,28,0.12444444444444444,-0.04111111111111111,Self_motion (1)
+perfective_and_uncertain,durkh,Self_motion,2,Inheritance,1,0.5,235,28,0.11914893617021277,0.38085106382978723,Self_motion (1)
+perfective_and_uncertain,far,Self_motion,23,Inheritance,1,0.043478260869565216,214,28,0.1308411214953271,-0.08736286062576187,Self_motion (1)
+perfective_and_uncertain,iber,Self_motion,9,Inheritance,1,0.1111111111111111,228,28,0.12280701754385964,-0.011695906432748537,Self_motion (1)
+perfective_and_uncertain,on,Self_motion,25,Inheritance,3,0.12,212,26,0.12264150943396226,-0.002641509433962269,Self_motion (3)
+perfective_and_uncertain,op,Self_motion,26,Inheritance,1,0.038461538461538464,211,28,0.13270142180094788,-0.09423988333940941,Self_motion (1)
+perfective_and_uncertain,oyf,Self_motion,16,Inheritance,1,0.0625,221,28,0.12669683257918551,-0.06419683257918551,Cotheme (1)
+perfective_and_uncertain,oys,Self_motion,41,Inheritance,3,0.07317073170731707,196,26,0.1326530612244898,-0.059482329517172736,Self_motion (3)
+perfective_and_uncertain,tse,Self_motion,11,Inheritance,0,0,226,29,0.12831858407079647,-0.12831858407079647,
+perfective_and_uncertain,tsu,Self_motion,20,Inheritance,3,0.15,217,26,0.11981566820276497,0.030184331797235023,Self_motion (3)
+perfective_and_uncertain,unter,Self_motion,3,Inheritance,1,0.3333333333333333,234,28,0.11965811965811966,0.21367521367521364,Self_motion (1)
+perfective_and_uncertain,ant,Cause_motion,1,Inheritance,0,0,236,6,0.025423728813559324,-0.025423728813559324,
+perfective_and_uncertain,arayn,Cause_motion,16,Inheritance,0,0,221,6,0.027149321266968326,-0.027149321266968326,
+perfective_and_uncertain,arop,Cause_motion,7,Inheritance,1,0.14285714285714285,230,5,0.021739130434782608,0.12111801242236024,Cause_motion (1)
+perfective_and_uncertain,arum,Cause_motion,5,Inheritance,0,0,232,6,0.02586206896551724,-0.02586206896551724,
+perfective_and_uncertain,avek,Cause_motion,9,Inheritance,1,0.1111111111111111,228,5,0.021929824561403508,0.0891812865497076,Cause_motion (1)
+perfective_and_uncertain,ayn,Cause_motion,4,Inheritance,0,0,233,6,0.02575107296137339,-0.02575107296137339,
+perfective_and_uncertain,ba,Cause_motion,7,Inheritance,0,0,230,6,0.02608695652173913,-0.02608695652173913,
+perfective_and_uncertain,der,Cause_motion,12,Inheritance,1,0.08333333333333333,225,5,0.022222222222222223,0.0611111111111111,Cause_motion (1)
+perfective_and_uncertain,durkh,Cause_motion,2,Inheritance,0,0,235,6,0.02553191489361702,-0.02553191489361702,
+perfective_and_uncertain,far,Cause_motion,23,Inheritance,1,0.043478260869565216,214,5,0.02336448598130841,0.020113774888256806,Cause_motion (1)
+perfective_and_uncertain,iber,Cause_motion,9,Inheritance,1,0.1111111111111111,228,5,0.021929824561403508,0.0891812865497076,Cause_motion (1)
+perfective_and_uncertain,on,Cause_motion,25,Inheritance,0,0,212,6,0.02830188679245283,-0.02830188679245283,
+perfective_and_uncertain,op,Cause_motion,26,Inheritance,0,0,211,6,0.02843601895734597,-0.02843601895734597,
+perfective_and_uncertain,oyf,Cause_motion,16,Inheritance,1,0.0625,221,5,0.02262443438914027,0.039875565610859726,Cause_motion (1)
+perfective_and_uncertain,oys,Cause_motion,41,Inheritance,0,0,196,6,0.030612244897959183,-0.030612244897959183,
+perfective_and_uncertain,tse,Cause_motion,11,Inheritance,0,0,226,6,0.02654867256637168,-0.02654867256637168,
+perfective_and_uncertain,tsu,Cause_motion,20,Inheritance,0,0,217,6,0.027649769585253458,-0.027649769585253458,
+perfective_and_uncertain,unter,Cause_motion,3,Inheritance,0,0,234,6,0.02564102564102564,-0.02564102564102564,
+perfective_and_uncertain,ant,Transitive_action,1,Inheritance,0,0,236,96,0.4067796610169492,-0.4067796610169492,
+perfective_and_uncertain,arayn,Transitive_action,16,Inheritance,2,0.125,221,94,0.4253393665158371,-0.3003393665158371,Separating (1); Taking (1)
+perfective_and_uncertain,arop,Transitive_action,7,Inheritance,2,0.2857142857142857,230,94,0.40869565217391307,-0.12298136645962737,Cause_motion (1); Cause_to_fragment (1)
+perfective_and_uncertain,arum,Transitive_action,5,Inheritance,0,0,232,96,0.41379310344827586,-0.41379310344827586,
+perfective_and_uncertain,avek,Transitive_action,9,Inheritance,4,0.4444444444444444,228,92,0.40350877192982454,0.04093567251461988,Attack (2); Cause_motion (1); Taking (1)
+perfective_and_uncertain,ayn,Transitive_action,4,Inheritance,2,0.5,233,94,0.4034334763948498,0.09656652360515022,Communication (1); Taking (1)
+perfective_and_uncertain,ba,Transitive_action,7,Inheritance,3,0.42857142857142855,230,93,0.4043478260869565,0.02422360248447203,Attack (1); Creating (1); Using (1)
+perfective_and_uncertain,der,Transitive_action,12,Inheritance,3,0.25,225,93,0.41333333333333333,-0.16333333333333333,Attack (2); Cause_motion (1)
+perfective_and_uncertain,durkh,Transitive_action,2,Inheritance,1,0.5,235,95,0.40425531914893614,0.09574468085106386,Attack (1)
+perfective_and_uncertain,far,Transitive_action,23,Inheritance,11,0.4782608695652174,214,85,0.397196261682243,0.08106460788297443,Destroying (2); Cause_motion (1); Creating (1); Cutting (1); Dispersal (1); Hiding_objects (1); Inhibit_movement (1); Rape (1); Soaking (1); Taking (1)
+perfective_and_uncertain,iber,Transitive_action,9,Inheritance,1,0.1111111111111111,228,95,0.4166666666666667,-0.3055555555555556,Cause_motion (1)
+perfective_and_uncertain,on,Transitive_action,25,Inheritance,13,0.52,212,83,0.3915094339622642,0.12849056603773584,Dispersal (3); Cause_temperature_change (2); Filling (2); Setting_fire (2); Taking (2); Communication (1); Hiding_objects (1)
+perfective_and_uncertain,op,Transitive_action,26,Inheritance,10,0.38461538461538464,211,86,0.4075829383886256,-0.022967553773240945,Taking (3); Cutting (2); Grooming (2); Cause_to_fragment (1); Dispersal (1); Separating (1)
+perfective_and_uncertain,oyf,Transitive_action,16,Inheritance,9,0.5625,221,87,0.3936651583710407,0.1688348416289593,Cause_to_fragment (2); Taking (2); Cause_motion (1); Communication (1); Creating (1); Grooming (1); Killing (1)
+perfective_and_uncertain,oys,Transitive_action,41,Inheritance,11,0.2682926829268293,196,85,0.4336734693877551,-0.1653807864609258,Communication (2); Grooming (2); Taking (2); Creating (1); Cutting (1); Education_teaching (1); Grinding (1); Text_creation (1)
+perfective_and_uncertain,tse,Transitive_action,11,Inheritance,10,0.9090909090909091,226,86,0.3805309734513274,0.5285599356395816,Attack (4); Cause_to_fragment (2); Separating (2); Destroying (1); Dispersal (1)
+perfective_and_uncertain,tsu,Transitive_action,20,Inheritance,13,0.65,217,83,0.3824884792626728,0.2675115207373272,Taking (5); Attack (2); Hiding_objects (2); Communication (1); Creating (1); Separating (1); Text_creation (1)
+perfective_and_uncertain,unter,Transitive_action,3,Inheritance,1,0.3333333333333333,234,95,0.405982905982906,-0.07264957264957267,Setting_fire (1)
+perfective_and_uncertain,ant,State,1,Inheritance,0,0,236,30,0.1271186440677966,-0.1271186440677966,
+perfective_and_uncertain,arayn,State,16,Inheritance,2,0.125,221,28,0.12669683257918551,-0.0016968325791855143,Posture (2)
+perfective_and_uncertain,arop,State,7,Inheritance,0,0,230,30,0.13043478260869565,-0.13043478260869565,
+perfective_and_uncertain,arum,State,5,Inheritance,0,0,232,30,0.12931034482758622,-0.12931034482758622,
+perfective_and_uncertain,avek,State,9,Inheritance,0,0,228,30,0.13157894736842105,-0.13157894736842105,
+perfective_and_uncertain,ayn,State,4,Inheritance,0,0,233,30,0.12875536480686695,-0.12875536480686695,
+perfective_and_uncertain,ba,State,7,Inheritance,0,0,230,30,0.13043478260869565,-0.13043478260869565,
+perfective_and_uncertain,der,State,12,Inheritance,0,0,225,30,0.13333333333333333,-0.13333333333333333,
+perfective_and_uncertain,durkh,State,2,Inheritance,0,0,235,30,0.1276595744680851,-0.1276595744680851,
+perfective_and_uncertain,far,State,23,Inheritance,3,0.13043478260869565,214,27,0.1261682242990654,0.004266558309630242,Emotions (3)
+perfective_and_uncertain,iber,State,9,Inheritance,2,0.2222222222222222,228,28,0.12280701754385964,0.09941520467836257,Dead_or_alive (2)
+perfective_and_uncertain,on,State,25,Inheritance,2,0.08,212,28,0.1320754716981132,-0.052075471698113204,Posture (1); State (1)
+perfective_and_uncertain,op,State,26,Inheritance,6,0.23076923076923078,211,24,0.11374407582938388,0.1170251549398469,Posture (3); State (3)
+perfective_and_uncertain,oyf,State,16,Inheritance,2,0.125,221,28,0.12669683257918551,-0.0016968325791855143,Posture (2)
+perfective_and_uncertain,oys,State,41,Inheritance,10,0.24390243902439024,196,20,0.10204081632653061,0.14186162269785962,Posture (5); State (3); Dead_or_alive (2)
+perfective_and_uncertain,tse,State,11,Inheritance,1,0.09090909090909091,226,29,0.12831858407079647,-0.037409493161705554,Emotions (1)
+perfective_and_uncertain,tsu,State,20,Inheritance,2,0.1,217,28,0.12903225806451613,-0.02903225806451612,Posture (2)
+perfective_and_uncertain,unter,State,3,Inheritance,0,0,234,30,0.1282051282051282,-0.1282051282051282,
+perfective_and_uncertain,ant,Getting,1,Inheritance,0,0,236,20,0.0847457627118644,-0.0847457627118644,
+perfective_and_uncertain,arayn,Getting,16,Inheritance,1,0.0625,221,19,0.08597285067873303,-0.02347285067873303,Taking (1)
+perfective_and_uncertain,arop,Getting,7,Inheritance,0,0,230,20,0.08695652173913043,-0.08695652173913043,
+perfective_and_uncertain,arum,Getting,5,Inheritance,0,0,232,20,0.08620689655172414,-0.08620689655172414,
+perfective_and_uncertain,avek,Getting,9,Inheritance,1,0.1111111111111111,228,19,0.08333333333333333,0.027777777777777776,Taking (1)
+perfective_and_uncertain,ayn,Getting,4,Inheritance,2,0.5,233,18,0.07725321888412018,0.4227467811158798,Commerce_buy (1); Taking (1)
+perfective_and_uncertain,ba,Getting,7,Inheritance,0,0,230,20,0.08695652173913043,-0.08695652173913043,
+perfective_and_uncertain,der,Getting,12,Inheritance,0,0,225,20,0.08888888888888889,-0.08888888888888889,
+perfective_and_uncertain,durkh,Getting,2,Inheritance,0,0,235,20,0.0851063829787234,-0.0851063829787234,
+perfective_and_uncertain,far,Getting,23,Inheritance,1,0.043478260869565216,214,19,0.08878504672897196,-0.04530678585940674,Taking (1)
+perfective_and_uncertain,iber,Getting,9,Inheritance,0,0,228,20,0.08771929824561403,-0.08771929824561403,
+perfective_and_uncertain,on,Getting,25,Inheritance,2,0.08,212,18,0.08490566037735849,-0.004905660377358484,Taking (2)
+perfective_and_uncertain,op,Getting,26,Inheritance,3,0.11538461538461539,211,17,0.08056872037914692,0.03481589500546847,Taking (3)
+perfective_and_uncertain,oyf,Getting,16,Inheritance,2,0.125,221,18,0.08144796380090498,0.04355203619909502,Taking (2)
+perfective_and_uncertain,oys,Getting,41,Inheritance,3,0.07317073170731707,196,17,0.08673469387755102,-0.01356396217023395,Taking (2); Commerce_buy (1)
+perfective_and_uncertain,tse,Getting,11,Inheritance,0,0,226,20,0.08849557522123894,-0.08849557522123894,
+perfective_and_uncertain,tsu,Getting,20,Inheritance,5,0.25,217,15,0.06912442396313365,0.18087557603686635,Taking (5)
+perfective_and_uncertain,unter,Getting,3,Inheritance,0,0,234,20,0.08547008547008547,-0.08547008547008547,
+perfective_and_uncertain,ant,Giving,1,Inheritance,0,0,236,1,0.00423728813559322,-0.00423728813559322,
+perfective_and_uncertain,arayn,Giving,16,Inheritance,0,0,221,1,0.004524886877828055,-0.004524886877828055,
+perfective_and_uncertain,arop,Giving,7,Inheritance,0,0,230,1,0.004347826086956522,-0.004347826086956522,
+perfective_and_uncertain,arum,Giving,5,Inheritance,0,0,232,1,0.004310344827586207,-0.004310344827586207,
+perfective_and_uncertain,avek,Giving,9,Inheritance,0,0,228,1,0.0043859649122807015,-0.0043859649122807015,
+perfective_and_uncertain,ayn,Giving,4,Inheritance,0,0,233,1,0.004291845493562232,-0.004291845493562232,
+perfective_and_uncertain,ba,Giving,7,Inheritance,0,0,230,1,0.004347826086956522,-0.004347826086956522,
+perfective_and_uncertain,der,Giving,12,Inheritance,0,0,225,1,0.0044444444444444444,-0.0044444444444444444,
+perfective_and_uncertain,durkh,Giving,2,Inheritance,0,0,235,1,0.00425531914893617,-0.00425531914893617,
+perfective_and_uncertain,far,Giving,23,Inheritance,0,0,214,1,0.004672897196261682,-0.004672897196261682,
+perfective_and_uncertain,iber,Giving,9,Inheritance,0,0,228,1,0.0043859649122807015,-0.0043859649122807015,
+perfective_and_uncertain,on,Giving,25,Inheritance,0,0,212,1,0.0047169811320754715,-0.0047169811320754715,
+perfective_and_uncertain,op,Giving,26,Inheritance,1,0.038461538461538464,211,0,0,0.038461538461538464,Giving (1)
+perfective_and_uncertain,oyf,Giving,16,Inheritance,0,0,221,1,0.004524886877828055,-0.004524886877828055,
+perfective_and_uncertain,oys,Giving,41,Inheritance,0,0,196,1,0.00510204081632653,-0.00510204081632653,
+perfective_and_uncertain,tse,Giving,11,Inheritance,0,0,226,1,0.004424778761061947,-0.004424778761061947,
+perfective_and_uncertain,tsu,Giving,20,Inheritance,0,0,217,1,0.004608294930875576,-0.004608294930875576,
+perfective_and_uncertain,unter,Giving,3,Inheritance,0,0,234,1,0.004273504273504274,-0.004273504273504274,
+perfective_and_uncertain,ant,Perception,1,Inheritance,0,0,236,4,0.01694915254237288,-0.01694915254237288,
+perfective_and_uncertain,arayn,Perception,16,Inheritance,1,0.0625,221,3,0.013574660633484163,0.04892533936651584,Perception_active (1)
+perfective_and_uncertain,arop,Perception,7,Inheritance,0,0,230,4,0.017391304347826087,-0.017391304347826087,
+perfective_and_uncertain,arum,Perception,5,Inheritance,1,0.2,232,3,0.01293103448275862,0.1870689655172414,Perception_active (1)
+perfective_and_uncertain,avek,Perception,9,Inheritance,0,0,228,4,0.017543859649122806,-0.017543859649122806,
+perfective_and_uncertain,ayn,Perception,4,Inheritance,0,0,233,4,0.017167381974248927,-0.017167381974248927,
+perfective_and_uncertain,ba,Perception,7,Inheritance,1,0.14285714285714285,230,3,0.013043478260869565,0.12981366459627328,Perception (1)
+perfective_and_uncertain,der,Perception,12,Inheritance,1,0.08333333333333333,225,3,0.013333333333333334,0.06999999999999999,Sensation (1)
+perfective_and_uncertain,durkh,Perception,2,Inheritance,0,0,235,4,0.01702127659574468,-0.01702127659574468,
+perfective_and_uncertain,far,Perception,23,Inheritance,0,0,214,4,0.018691588785046728,-0.018691588785046728,
+perfective_and_uncertain,iber,Perception,9,Inheritance,0,0,228,4,0.017543859649122806,-0.017543859649122806,
+perfective_and_uncertain,on,Perception,25,Inheritance,0,0,212,4,0.018867924528301886,-0.018867924528301886,
+perfective_and_uncertain,op,Perception,26,Inheritance,0,0,211,4,0.018957345971563982,-0.018957345971563982,
+perfective_and_uncertain,oyf,Perception,16,Inheritance,0,0,221,4,0.01809954751131222,-0.01809954751131222,
+perfective_and_uncertain,oys,Perception,41,Inheritance,0,0,196,4,0.02040816326530612,-0.02040816326530612,
+perfective_and_uncertain,tse,Perception,11,Inheritance,0,0,226,4,0.017699115044247787,-0.017699115044247787,
+perfective_and_uncertain,tsu,Perception,20,Inheritance,0,0,217,4,0.018433179723502304,-0.018433179723502304,
+perfective_and_uncertain,unter,Perception,3,Inheritance,0,0,234,4,0.017094017094017096,-0.017094017094017096,
+perfective_and_uncertain,ant,Communication,1,Inheritance,0,0,236,6,0.025423728813559324,-0.025423728813559324,
+perfective_and_uncertain,arayn,Communication,16,Inheritance,0,0,221,6,0.027149321266968326,-0.027149321266968326,
+perfective_and_uncertain,arop,Communication,7,Inheritance,0,0,230,6,0.02608695652173913,-0.02608695652173913,
+perfective_and_uncertain,arum,Communication,5,Inheritance,0,0,232,6,0.02586206896551724,-0.02586206896551724,
+perfective_and_uncertain,avek,Communication,9,Inheritance,0,0,228,6,0.02631578947368421,-0.02631578947368421,
+perfective_and_uncertain,ayn,Communication,4,Inheritance,1,0.25,233,5,0.02145922746781116,0.22854077253218885,Communication (1)
+perfective_and_uncertain,ba,Communication,7,Inheritance,0,0,230,6,0.02608695652173913,-0.02608695652173913,
+perfective_and_uncertain,der,Communication,12,Inheritance,0,0,225,6,0.02666666666666667,-0.02666666666666667,
+perfective_and_uncertain,durkh,Communication,2,Inheritance,0,0,235,6,0.02553191489361702,-0.02553191489361702,
+perfective_and_uncertain,far,Communication,23,Inheritance,0,0,214,6,0.028037383177570093,-0.028037383177570093,
+perfective_and_uncertain,iber,Communication,9,Inheritance,0,0,228,6,0.02631578947368421,-0.02631578947368421,
+perfective_and_uncertain,on,Communication,25,Inheritance,1,0.04,212,5,0.02358490566037736,0.01641509433962264,Communication (1)
+perfective_and_uncertain,op,Communication,26,Inheritance,0,0,211,6,0.02843601895734597,-0.02843601895734597,
+perfective_and_uncertain,oyf,Communication,16,Inheritance,1,0.0625,221,5,0.02262443438914027,0.039875565610859726,Communication (1)
+perfective_and_uncertain,oys,Communication,41,Inheritance,2,0.04878048780487805,196,4,0.02040816326530612,0.02837232453957193,Communication (2)
+perfective_and_uncertain,tse,Communication,11,Inheritance,0,0,226,6,0.02654867256637168,-0.02654867256637168,
+perfective_and_uncertain,tsu,Communication,20,Inheritance,1,0.05,217,5,0.02304147465437788,0.026958525345622122,Communication (1)
+perfective_and_uncertain,unter,Communication,3,Inheritance,0,0,234,6,0.02564102564102564,-0.02564102564102564,
+perfective_and_uncertain,ant,Cogitation,1,Inheritance,0,0,236,2,0.00847457627118644,-0.00847457627118644,
+perfective_and_uncertain,arayn,Cogitation,16,Inheritance,0,0,221,2,0.00904977375565611,-0.00904977375565611,
+perfective_and_uncertain,arop,Cogitation,7,Inheritance,0,0,230,2,0.008695652173913044,-0.008695652173913044,
+perfective_and_uncertain,arum,Cogitation,5,Inheritance,0,0,232,2,0.008620689655172414,-0.008620689655172414,
+perfective_and_uncertain,avek,Cogitation,9,Inheritance,0,0,228,2,0.008771929824561403,-0.008771929824561403,
+perfective_and_uncertain,ayn,Cogitation,4,Inheritance,0,0,233,2,0.008583690987124463,-0.008583690987124463,
+perfective_and_uncertain,ba,Cogitation,7,Inheritance,0,0,230,2,0.008695652173913044,-0.008695652173913044,
+perfective_and_uncertain,der,Cogitation,12,Inheritance,0,0,225,2,0.008888888888888889,-0.008888888888888889,
+perfective_and_uncertain,durkh,Cogitation,2,Inheritance,0,0,235,2,0.00851063829787234,-0.00851063829787234,
+perfective_and_uncertain,far,Cogitation,23,Inheritance,0,0,214,2,0.009345794392523364,-0.009345794392523364,
+perfective_and_uncertain,iber,Cogitation,9,Inheritance,0,0,228,2,0.008771929824561403,-0.008771929824561403,
+perfective_and_uncertain,on,Cogitation,25,Inheritance,0,0,212,2,0.009433962264150943,-0.009433962264150943,
+perfective_and_uncertain,op,Cogitation,26,Inheritance,0,0,211,2,0.009478672985781991,-0.009478672985781991,
+perfective_and_uncertain,oyf,Cogitation,16,Inheritance,0,0,221,2,0.00904977375565611,-0.00904977375565611,
+perfective_and_uncertain,oys,Cogitation,41,Inheritance,2,0.04878048780487805,196,0,0,0.04878048780487805,Assessing (1); Cogitation (1)
+perfective_and_uncertain,tse,Cogitation,11,Inheritance,0,0,226,2,0.008849557522123894,-0.008849557522123894,
+perfective_and_uncertain,tsu,Cogitation,20,Inheritance,0,0,217,2,0.009216589861751152,-0.009216589861751152,
+perfective_and_uncertain,unter,Cogitation,3,Inheritance,0,0,234,2,0.008547008547008548,-0.008547008547008548,
+perfective_and_uncertain,ant,Emotions,1,Inheritance,0,0,236,4,0.01694915254237288,-0.01694915254237288,
+perfective_and_uncertain,arayn,Emotions,16,Inheritance,0,0,221,4,0.01809954751131222,-0.01809954751131222,
+perfective_and_uncertain,arop,Emotions,7,Inheritance,0,0,230,4,0.017391304347826087,-0.017391304347826087,
+perfective_and_uncertain,arum,Emotions,5,Inheritance,0,0,232,4,0.017241379310344827,-0.017241379310344827,
+perfective_and_uncertain,avek,Emotions,9,Inheritance,0,0,228,4,0.017543859649122806,-0.017543859649122806,
+perfective_and_uncertain,ayn,Emotions,4,Inheritance,0,0,233,4,0.017167381974248927,-0.017167381974248927,
+perfective_and_uncertain,ba,Emotions,7,Inheritance,0,0,230,4,0.017391304347826087,-0.017391304347826087,
+perfective_and_uncertain,der,Emotions,12,Inheritance,0,0,225,4,0.017777777777777778,-0.017777777777777778,
+perfective_and_uncertain,durkh,Emotions,2,Inheritance,0,0,235,4,0.01702127659574468,-0.01702127659574468,
+perfective_and_uncertain,far,Emotions,23,Inheritance,3,0.13043478260869565,214,1,0.004672897196261682,0.12576188541243397,Emotions (3)
+perfective_and_uncertain,iber,Emotions,9,Inheritance,0,0,228,4,0.017543859649122806,-0.017543859649122806,
+perfective_and_uncertain,on,Emotions,25,Inheritance,0,0,212,4,0.018867924528301886,-0.018867924528301886,
+perfective_and_uncertain,op,Emotions,26,Inheritance,0,0,211,4,0.018957345971563982,-0.018957345971563982,
+perfective_and_uncertain,oyf,Emotions,16,Inheritance,0,0,221,4,0.01809954751131222,-0.01809954751131222,
+perfective_and_uncertain,oys,Emotions,41,Inheritance,0,0,196,4,0.02040816326530612,-0.02040816326530612,
+perfective_and_uncertain,tse,Emotions,11,Inheritance,1,0.09090909090909091,226,3,0.01327433628318584,0.07763475462590508,Emotions (1)
+perfective_and_uncertain,tsu,Emotions,20,Inheritance,0,0,217,4,0.018433179723502304,-0.018433179723502304,
+perfective_and_uncertain,unter,Emotions,3,Inheritance,0,0,234,4,0.017094017094017096,-0.017094017094017096,

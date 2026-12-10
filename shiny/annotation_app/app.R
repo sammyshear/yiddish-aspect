@@ -1,11 +1,15 @@
 here::i_am("shiny/annotation_app/app.R")
 library(shiny)
+library(htmltools, include.only = "htmlEscape")
+library(jsonlite, include.only = "fromJSON")
+library(stringr)
+library(tibble)
 
 source(here::here("src/prep/WordAnnotations.R"), local = TRUE)
 
 load_tag_config <- function(work) {
-  tags_config <- jsonlite::fromJSON(file.path(work, "tags.json"))
-  catalog <- jsonlite::fromJSON(file.path(work, "framenet_catalog.json"))
+  tags_config <- fromJSON(file.path(work, "tags.json"))
+  catalog <- fromJSON(file.path(work, "framenet_catalog.json"))
   frames <- catalog$frames
   if (!length(frames)) {
     frames <- data.frame(id = character(), name = character(),
@@ -43,11 +47,11 @@ load_tag_config <- function(work) {
 }
 
 highlight_word <- function(utterance, match_index) {
-  locations <- stringr::str_locate_all(utterance, prefixed_verb_pattern)[[1]]
+  locations <- str_locate_all(utterance, prefixed_verb_pattern)[[1]]
   if (match_index > nrow(locations)) return(utterance)
   start <- locations[match_index, "start"]
   end <- locations[match_index, "end"]
-  escape <- htmltools::htmlEscape
+  escape <- htmlEscape
   HTML(paste0(escape(substr(utterance, 1L, start - 1L)),
               "<mark>", escape(substr(utterance, start, end)), "</mark>",
               escape(substring(utterance, end + 1L))))
@@ -214,7 +218,7 @@ annotation_app <- function(root = here::here()) {
         showNotification("Choose a catalog frame and perfectivity, or mark Needs review.", type = "warning")
         return()
       }
-      row <- tibble::tibble(
+      row <- tibble(
         word = word, frame_id = na_if(frame, ""), perfective = na_if(perfective, ""),
         status = if (review) "Needs review" else "Complete", note = na_if(input[[id("note")]], "")
       )

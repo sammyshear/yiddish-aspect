@@ -1,6 +1,7 @@
 here::i_am("src/prep/GenerateWorkCsvs.R")
 library(dplyr)
 library(readr)
+library(withr)
 
 source(here::here("src/prep/WordAnnotations.R"), local = TRUE)
 
@@ -20,7 +21,7 @@ balance_word_order <- function(words, matches_by_word, completed_words = charact
   speaker_ids <- lapply(speakers_by_word, match, table = speakers)
   speaker_counts <- tabulate(as.integer(unlist(speaker_ids[completed], use.names = FALSE)),
                              nbins = length(speakers))
-  tie_order <- withr::with_seed(42L, sample.int(word_count))
+  tie_order <- with_seed(42L, sample.int(word_count))
   result <- c(which(completed), integer(sum(!completed)))
 
   for (position in sum(completed) + seq_len(sum(!completed))) {
