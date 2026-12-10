@@ -1,0 +1,4 @@
+word,prefix,verb,speaker,context_before_role,context_before,utterance,context_after,context_after_role,match_index
+oyslernen,oys,lernen,Fanny Portnoy,interviewer,rusish tsu redn?,in shul. mir hobn shoyn geredt rusish. bay a kind tsu oyslernen an ander shprakh. ershtns rusish iz mir geven,"der klang iz mir geven bakant, vayl ikh fleg dos hern in shtub.",interviewee,1
+oyslernen,oys,lernen,Fanny Portnoy,interviewee,iz azoy arum az ikh hob gearbet,bislekhvayz UNK vos ikh hob zikh gekent oyslernen tsu neyen,"hob ikh geneyt, un ikh fleg onnemen arbet.",interviewee,1
+oyslernen,oys,lernen,Lee Shuldman,interviewee,"hot men gelernt dem himen,","un m'hot gelernt dortn, eh, ey- vos ken men zikh oyslernen? eh, er, er iz dokh nit geven de- afile keyn yor der litvin, ye.","hot men zikh oysgelernt a bisl un nakher hot oysgebrokhn vayter di milkhome, iz der daytsh arayn.",interviewee,1

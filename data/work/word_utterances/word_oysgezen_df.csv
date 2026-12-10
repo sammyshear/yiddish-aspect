@@ -1,0 +1,5 @@
+word,prefix,verb,speaker,context_before_role,context_before,utterance,context_after,context_after_role,match_index
+oysgezen,oys,gezen,Fanny Portnoy,interviewee,"gefunen KATJAn, un zi iz geven azoy tsufridn.",ikh zol dir UNK aykh dertseyln vi zi hot oysgezen?,vi KATJA iz geven elegant?,interviewee,2
+oysgezen,oys,gezen,Mayer Abramovitch,interviewee,"in der heym yontoyvim iz gevezn,","se gevezn a groyse zakh di yontoyvim in der heym, se hot oysgezen di hoyz",in dem yomtev andersh vi a gants yor.,interviewee,1
+oysgezen,oys,gezen,Nina Zlatkin,interviewee,UNK dortn... un az m'hot undz shoyn unterzukht...,"un m'hot oysgezen vi meshugoim, mit opgeshorene kep, mit a shvartse kleyd.",epes tsufelik iz dortn geven epes a meserl vu.,interviewee,1
+oysgezen,oys,gezen,Nina Zlatkin,interviewee,dos iz geven shreklekh.,un di mentshn hobn dortn ale oysgezen vi meshugoim.,un yedn inderfri,interviewee,1

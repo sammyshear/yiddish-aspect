@@ -4,69 +4,103 @@ These are the R scripts used for prepping the data, both before the manual annot
 
 ## txt2csv.R
 
-This script grabs every raw transcript (which are stored as `txt` files) in `data/raw` and converts it into one big `csv` file called `data/pre/merged.csv` which contains the source filename, the speaker, and the utterance on a line. It defines a function `txt2csv` which is called at the bottom of the file to create the merged `csv` file with the relevant parameters. If the directory structure differs such that `data/raw` and `data/pre` are not the correct paths, the function call can be changed to match.
+### Function txt2csv(my_dir, my_csv_filepath)
 
-> [!NOTE]
-> The transcripts are basically already in a `tsv` format (with a `\t` delimiter), but were not designed in a way that they are automatically parsable, which is why there is some manipulation required for the `read_delim` call.
+- my_dir — Directory to search recursively for .txt transcripts.
+- my_csv_filepath — Output path without the .csv extension.
+- Writes filename, speaker, and utterance columns to the output CSV.
 
-### function txt2csv
+## PotentialUtteranceCsv.R
 
-This function first recursively globs every `txt` file in the supplied directory (`my_dir`), escapes all quotes present in each file with the `readr` double quote method, reads those individual files into their own dataframes with `readr`, and finally merges those dataframes into a single one which is written to the final `csv` file (at `my_csv_filepath`).
+### Function clean_speakers(my_csv)
 
-#### Parameters
+- my_csv — Path to the merged transcript CSV.
+- Returns Interviewee utterances with the preceding and following utterances and their speaker roles.
 
-- `my_dir`: the path to the directory to take raw `txt` files from.
-- `my_csv_filepath`: the path to save the final `csv` file to, including a file name, but not the file extension.
+### Function match_utterances(my_df)
 
-## PotentialUtterancesCsv.R
+- my_df — Data frame containing an utterance column.
+- Returns Rows with at least one match to prefixed_verb_pattern, excluding whole utterances containing standalone tsuzamen, ban, or banen.
 
-This script is designed to read a `csv` file in the format which `txt2csv.R` produces and clean the resulting dataframe to only include an interviewee's utterances which match a Regular Expression to determine a use of the tested construction within the utterance (a matched utterance does not mean that the construction is used for the "perfective aspect," just that it follows that shape). The dataframe also includes adjacent utterances for additional context and whether that adjacent context was spoken by the interviewee or interviewer (different for each side). The final "matched" dataframe is written to a new `csv`, in this case called `data/pre/matched.csv`. It defines two functions: `clean_speakers` and `match_utterances` which are called in tandem at the bottom of the file.
+### Variable matched
 
-### function clean_speakers
-
-This function reads a `csv` file (`my_csv`), performs an operation to clean the filename column to be identical to the speaker column, adds adjacent utterances to each row as context columns with identified speaker roles, then drops rows where the speaker of the main utterance is not the interviewee, drops the `filename` column, and returns the final dataframe.
-
-#### Parameters
-
-- `my_csv`: the path to the input `csv` file (should be in the format of a `csv` file created by `txt2csv.R`)
-
-### function match_utterances
-
-This function reads a dataframe (`my_df`) and drops all rows where the utterance does not match a Regular Expression `\\b(oys|op|oyf|far|tse|der|tsu|ayn|ba)(\\w{2,}(n|t))\\b` which filters to only utterances that use the prefix+verb construction I am testing. It then additionally drops any already known false positive matches and returns the final dataframe.
-
-#### Parameters
-
-- `my_df`: the dataframe that should have its utterances matched with the regex.
+- Candidate utterance table written to data/pre/matched.csv.
 
 ## AnnotationExtras.R
 
-This script includes the function `add_annotation_columns` used in other scripts.
+### Variable prefixed_verb_pattern
 
-### function add_annotation_columns
+- Shared regular expression for candidate filtering and word extraction. Capture groups 1 and 2 contain the prefix and verb, respectively.
 
-This function adds four columns to a dataframe (`my_df`): the prefix, the verb without the prefix, an empty column for an annotator to enter semantic tags, and an empty column for an annotator to input whether something is perfective or not. It also filters out any sentences with "insufficient" context (the utterance without the verb has a length less than 30).
+### Function add_word_columns_for_annotation(my_df)
 
-#### Parameters
+- my_df — Candidate utterance data frame containing an utterance column.
+- Returns One row per match, including repeated occurrences of the same word, with prefix, verb, and match_index. The match_index is the 1-based position among all matches in the utterance before filtering. Drops matches with fewer than 30 characters remaining after subtracting the matched word’s length.
 
-- `my_df`: the dataframe intended for modification.
+### Function generate_word_matches(my_df)
+
+- my_df — Candidate utterance table with speaker and context columns.
+- Returns word, prefix, verb, speaker, context_before_role, context_before, utterance, context_after, context_after_role, and match_index. The word key is prefix and verb concatenated.
 
 ## GenerateWorkCsvs.R
 
-This script generates the `csv` files used for the manual annotation process, which is intended to be done in batches of 50 utterances. It uses the function `add_annotation_columns` (stored in `AnnotationExtras.R`) to add columns to further help with and also contain the annotations, and defines the function `generate_work_csvs` which reads a "matched" `csv` and produces new `csv` files for each annotation batch.
+### Function generate_work_csvs(my_base_csv, my_work_dir)
 
-> [!WARNING]
-> The batches are intended to contain a random selection of utterances so that no batch contains only or primarily one speaker in case not every utterance is required or able to be annotated. This is designed to ensure some level of speaker variation within what does get annotated (and allow for preliminary statistical analysis before all batches are complete), but because of this choice, any regeneration of the work `csv` files will potentially lead to repeated utterances and/or loss of utterances if not all batches are (re)annotated after the regeneration. If any batch is complete but not all intended batches, you should presumably not regenerate the files.
+- my_base_csv — Path to the candidate utterance CSV.
+- my_work_dir — Directory for the generated exports.
+- Writes all_words_df.csv with one row per spelling and blank annotation fields, plus word_utterances/word_X_df.csv with one row per matched occurrence of spelling X.
+- Stops if one spelling maps to multiple prefix and verb pairs.
 
-### function generate_work_csvs
+## WordAnnotations.R
 
-This function reads a `csv` file (`my_base_csv`), in this case in the format of `merged.csv` from `PotentialUtterances.R`, adds the annotation columns from `add_annotation_columns`, then shuffles the rows and splits the dataframe into `csv` files with `num_rows` maximum rows each, stored in the directory at the path of `my_work_dir`.
+### Variables
 
-#### Parameters
+- word_columns — word, prefix, and verb.
+- utterance_columns — Speaker, utterance, and surrounding context fields.
+- match_columns — Word columns, utterance columns, and match_index.
+- annotation_columns — word, frame_id, perfective, status, and note.
 
-- `my_base_csv`: the input `csv` file.
-- `num_rows`: the number of rows to set as the maximum in a batch.
-- `my_work_dir`: the output path for all of the `csv` files.
+### Function read_annotation_csv(path, columns)
 
-## BaseVerbsList.R
+- path — Path to the CSV.
+- columns — Required column names.
+- Returns The parsed table with character columns and empty fields read as missing values. Stops on parsing problems or missing required columns.
 
-This script uses the `add_annotation_columns` function and provides a `txt` file in `data/work` with a list of all verbs and their matched prefixes. It is not intended for any specific data preparation tasks, rather it serves as the way to decide on which semantic tags are relevant to include in the testing.
+### Function check_word_keys(words)
+
+- words — Data frame containing the three word columns.
+- Stops if a key is missing, duplicated, contains a non-word character, or differs from the concatenated prefix and verb.
+
+### Function load_word_inputs(root = here::here())
+
+- root — Project directory.
+- Returns words, matches, and work. If the shared candidate CSV is present, the function derives the matches and checks them against the inventory. Otherwise, matches is NULL.
+
+### Function word_examples(inputs, word)
+
+- inputs — Result of load_word_inputs().
+- word — Exact spelling from the inventory.
+- Returns The word’s match rows from the shared table or its per-word CSV.
+
+### Function read_word_annotations(path)
+
+- path — Path to annotations.csv.
+- Returns Validated annotation rows, or an empty table with the annotation columns if the file is absent.
+
+### Function join_word_annotations(data, annotations)
+
+- data — Word inventory or utterance match table containing word.
+- annotations — Annotation table with one row per saved word.
+- Returns A left join by word that preserves the input rows and enforces at most one annotation per word.
+
+### Function save_word_annotation(path, row, original)
+
+- path — Path to annotations.csv.
+- row — New or revised annotation for a single word.
+- original — Previously loaded annotation for that word, or a zero-row annotation table.
+- Returns The updated annotation table after writing it. Stops if the saved row changed since it was loaded.
+
+### Function load_annotated_words(root = here::here())
+
+- root — Project directory.
+- Returns words with one row per inventory word, matches with one row per matched occurrence, and unmatched_annotations with saved decisions absent from the current inventory.

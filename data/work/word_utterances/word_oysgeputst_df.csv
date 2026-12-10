@@ -1,0 +1,3 @@
+word,prefix,verb,speaker,context_before_role,context_before,utterance,context_after,context_after_role,match_index
+oysgeputst,oys,geputst,Nina Zlatkin,interviewee,hobn zey gemakht a geto.,"hot men undz ongeton a gele... mayn mame, mayn mame hot no&lt;kh&gt; gezogt, ""dem ershtn mol oyf mayn lebn hot men mir oysgeputst!""",m'hot undz ongeton gele lates.,interviewee,2
+oysgeputst,oys,geputst,Nina Zlatkin,interviewer,vos hot zi gezogt?,"UNK ""dem ershtn mol hot men mir azoy sheyn oysgeputst!""","""azoy sheyn oysgeputst.""",interviewer,1

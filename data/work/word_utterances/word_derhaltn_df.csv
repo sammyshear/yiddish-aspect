@@ -1,0 +1,4 @@
+word,prefix,verb,speaker,context_before_role,context_before,utterance,context_after,context_after_role,match_index
+derhaltn,der,haltn,Lee Shuldman,interviewee,un bay nakht...,"s'iz kam tsum esn, kam tsum esn, ober di neshome hot men gekent derhaltn. fun di lagern hot men nokh gekent di neshome derhaltn, ye.","m'hot nokh gekent derhaltn, ye.",interviewee,1
+derhaltn,der,haltn,Lee Shuldman,interviewee,un bay nakht...,"s'iz kam tsum esn, kam tsum esn, ober di neshome hot men gekent derhaltn. fun di lagern hot men nokh gekent di neshome derhaltn, ye.","m'hot nokh gekent derhaltn, ye.",interviewee,2
+derhaltn,der,haltn,Lee Shuldman,interviewee,"hungerik, ye.","ober, ah, di neshome hot zikh derhaltn.",ye.,interviewee,1

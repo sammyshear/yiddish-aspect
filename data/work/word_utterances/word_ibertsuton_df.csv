@@ -1,0 +1,3 @@
+word,prefix,verb,speaker,context_before_role,context_before,utterance,context_after,context_after_role,match_index
+ibertsuton,iber,tsuton,Mayer Abramovitch,interviewee,un zey hobn undz gegebn a,"a BAD mit mit eh zakhn ibertsuton, mit nokh azelkhe,",un gegebn optsuesn,interviewee,1
+ibertsuton,iber,tsuton,Nina Zlatkin,interviewee,ober ikh hob nit gekent aroyfgeyn in ir.,"mayn eydem flegt mir brengen zakhn zikh ibertsuton,",un mir iz geven zeyer shlekht.,interviewee,1

@@ -1,0 +1,468 @@
+{
+  "release": "1.7",
+  "source": {
+    "name": "Berkeley FrameNet",
+    "frame_index": "https://framenet.info/frames",
+    "release_archive": "https://github.com/nltk/nltk_data/blob/gh-pages/packages/corpora/framenet_v17.xml",
+    "license": "https://creativecommons.org/licenses/by/3.0/",
+    "definition_format": "FrameNet definitions converted from annotated markup to plain text."
+  },
+  "frames": [
+    {
+      "name": "Body_movement",
+      "id": "16",
+      "definition": "This frame contains words for motions or actions an Agent performs using some part of his/her body.\n\nA number of words in this frame occur as blends with Communication, in which the action has an Addressee. For example,\n\nPat nodded at Kim.\n\nThese examples differ from Communication.Gesture in that no specific message need be expressed, as in\n\nShe nodded to him to sit down.\n\nSince this frame involves a particular type of motion, it contains the frame elements Source, Path, Goal and Area, which originate in the motion frame. All of these frame elements are generally expressed in PP Complements.\n\nThe boy swung his legs from under the table.",
+      "category": "Movement"
+    },
+    {
+      "name": "Bringing",
+      "id": "240",
+      "definition": "This frame concerns the movement of a Theme and an Agent and/or Carrier. The Agent, a person or other sentient entity, controls the shared Path by moving the Theme during the motion. In other words, the Agent has overall motion in directing the motion of the Theme. The Carrier may be a separate entity, or it may be the Agent's body. The Constant_location may be a subregion of the Agent's body or (a subregion of) a vehicle that the Agent uses.\n\nKarl carried the books across campus to the library on his head.\n\nKarl carried the books across campus to the library in his truck.\n\nKarl carried the books across campus to the library by truck.\n\nThe truck carried the books across campus to the library in specially designed boxes.\n\nThe FEs include Path, Goal, and Source. Area is an area that contains the motion when the path is understood as irregular.\nThis frame emphasizes the path of movement as opposed to the FEs Source or Goal as in Filling or Placing.",
+      "category": "Movement"
+    },
+    {
+      "name": "Cause_motion",
+      "id": "55",
+      "definition": "An Agent causes a Theme to move from a Source, along a Path, to a Goal. Different members of the frame emphasize the trajectory to different degrees, and a given instance of the frame will usually leave some of the Source, Path and/or Goal implicit. The completion of motion is not required (unlike the Placing frame, see below), although individual sentences annotated with this frame may emphasize the Goal.\n\nThis frame is very broad and contains several different kinds of words that refer to causing motion. Some words in this frame do not emphasize the Manner/Means of causing the motion (transfer.v, move.v). For many of the others (cast.v, throw.v, chuck.v, etc.), the Agent has control of the Theme only at the Source of motion, and does not experience overall motion. For others (e.g. drag.v, push.v, shove.v, etc.) the Agent has control of the Theme throughout the motion; for these words, the Theme is resistant to motion due to some friction with the surface along which they move.\n\nShe threw her shoes into the dryer .\n\nThe mechanic dragged the jack out from under the car .\n\nWe will move the sofa out of the room through the french doors, down the stairs, and onto the sidewalk .\n\nThis frame is used in a very large number of productive metaphors, not all of which can be outlined here. The most salient types include causing an entity, construed as a Theme, to change state from an initial state (Source) via an intermediate state (Path) to a final state (Goal):\n\nHillary was catapulted to stardom and his life has never been the same since . CNI\n\nShe felt as though flung from health to illness and back by the day , by the hour .\n\nOnce our parents are dead , we are catapulted into becoming the older generation ourselves . CNI\n\nCroquet was pushed out by tennis .\n\nA particularly divergent subtype casts changing someone's intentions as changing their location:\n\nDemocratsforced the Senate into a rare closed door session .\n\nHe nudged Mrs Thatcher towards acceptance of a unified Germany .\n\nAnother subtype is specifically about causing a change in quantity (the Theme) through some sequence of values (Source, Path, and Goal):\n\nBonus payments would be handed out for pushing up voting levels CNI .\n\nAnother type, with many subtypes, involves causing an action or state (construed as a Theme) to have an effect on another person or location or conceptual domain. In such cases, theGoal is used for the final affected domain, and Source for initial affected domain, Path for an intermediate affected domain, and Distance for degree of difference between original application of the action and final:\n\nJake had been hurling these same insults at her now for years\n\nOne can not press this argument too far .\n\nShe shoved the thought to the very back of her mind .\n\nShe flung him a savage little smile .\n\nAll of the foregoing metaphorical uses are annotated in this frame and marked \"Metaphor\", since they seem to be semantically motivated and not lexically idiosyncratic.\n\nThis frame contrasts with the following frames which talk about an Agent changing a Theme's position with respect to a landmark (either Source or Goal):\n\nIn Placing, the figure (Theme) is profiled as the object, and ends up on the ground (Goal). The focus is on the final stage of motion, in which the Theme ends up at the Goal, and usually stably remains there.\n\nJoyce placed the flowers onto the bed.\n\nIn Filling, the ground (Goal) is profiled as the object, and the figure (Theme) ends up on the ground (Goal).\n\nJohn filled the box with old toys.\n\nIn Removing, the figure (Theme) is profiled, and is removed from the ground (Source).\n\nJennifer removed the flowers from the bed.\n\nIn Emptying, the ground (Source) is profiled and the figure (Theme) is removed from it.\n\nJason emptied the box of the old toys .\n\nWords of this frame also differ from the words of the Bringing frame in that they are more general: either the Agent has a momentary interaction with the Theme that causes its motion, unlike the continuous causation of Bringing, or the Agent continuously acts on the Theme, but there is no supporting object that helps with the motion like the Carrier of the Bringing frame.",
+      "category": "Movement"
+    },
+    {
+      "name": "Cotheme",
+      "id": "56",
+      "definition": "This frame contains words that necessarily indicate the motion of two distinct objects. The Theme is typically animate and is expressed the same way a Self-mover is expressed in the Self-motion frame--i.e. as the subject of a target verb. The Cotheme may or may not be animate and is typically expressed as a direct object or an oblique. Source, Path, Goal, and the other frame elements common to motion words also regularly occur with the words in this frame.\n\nShe accompanied him in the ambulance to Hollywood Memorial Hospital.\n\nPolice persue teenage joyrider across three counties.\n\nMy pursuit of academic superiority shows that I was still striving to be the person my parents wanted me to be.",
+      "category": "Movement"
+    },
+    {
+      "name": "Dispersal",
+      "id": "267",
+      "definition": "An Agent or a Cause disperses or scatters Individuals from the Source,a relatively confined space, to a the Goal_area, a broader space.\n\nShe scattered his ashes in the bay.",
+      "category": "Movement"
+    },
+    {
+      "name": "Inhibit_movement",
+      "id": "245",
+      "definition": "An Agent restricts the movement of a Theme to within the vicinity of the Holding_location, despite the Theme's desire, plan, or tendency towards motion; the Agent may also use an Instrument. Alternatively, there may be a non-sentient Cause instead of an Agent restricting the Theme.\n\nFor many of these targets, the means is incorporated. For some LUs, the Theme is required to be a sentient entity. Several of these LUs may be used to describe punishment situations when the Theme is a sentient entity.\n\nThey held the package for two months in the border-patrol locker room .",
+      "category": "Movement"
+    },
+    {
+      "name": "Moving_in_place",
+      "id": "670",
+      "definition": "A Theme moves with respect to a Fixed_location, generally with a certain Periodicity, without undergoing unbounded translational motion or significant alteration of configuration/shape.\n\nIt vibrated from the wind.",
+      "category": "Movement"
+    },
+    {
+      "name": "Self_motion",
+      "id": "64",
+      "definition": "The Self_mover, a living being, moves under its own direction along a Path. Alternatively or in addition to Path, an Area, Direction, Source, or Goal for the movement may be mentioned.\n\nShe walked along the road for a while.\n\nMany of the lexical units in this frame can also describe the motion of vehicles (e.g., as external arguments). We treat these as belonging in this frame.\n\nThe cars scooted slowly towards the intersection.\n\nSelf_motion most prototypically involves individuals moving under their own power by means of their bodies. Many words also specify the manner of motion (swim, walk). This frame contains mostly words that fit this prototypical scenario, but the frame itself does not specify whether a separate vehicle is impossible, necessary, or unspecified. Lexical units that involve separate vehicles are associated with FEs that are not appropriate for the more general case of motion, so they are placed in the Operate_vehicle or Ride_vehicle frames (e.g., He drove across the country, She flew to Europe).",
+      "category": "Movement"
+    },
+    {
+      "name": "Dead_or_alive",
+      "id": "310",
+      "definition": "A Protagonist is in the dynamic, maintained state of being alive or has exited this state.\n\nFrank's dead body was apalling.",
+      "category": "Location, posture, and states"
+    },
+    {
+      "name": "Posture",
+      "id": "18",
+      "definition": "An Agent supports their body in a particular Location. The LUs of the frame convey which body part is the Point_of_contact where the Agent is supported, what orientation the body is in, and some overall arrangement of the limbs (especially the legs) and the torso.\n\nHe knelt down, hand on heart .",
+      "category": "Location, posture, and states"
+    },
+    {
+      "name": "Residence",
+      "id": "110",
+      "definition": "This frame has to do with people (the Residents) residing in Locations, sometimes with a Co-resident.\n\nPeter lives in New York.\n\nSue is an inhabitant of Los Angeles.",
+      "category": "Location, posture, and states"
+    },
+    {
+      "name": "State",
+      "id": "150",
+      "definition": "An Entity persists in a stable situation called a State",
+      "category": "Location, posture, and states"
+    },
+    {
+      "name": "Surrounding",
+      "id": "2911",
+      "definition": "A Figure surrounds a Ground. The Ground location is presented as more likely to be a known location than the location of the Figure. Some lexical units entail more-or-less complete surrounding in two or three dimensions (e.g. surround.v), while others entail surrounding on only two sides (e.g. astride.prep, straddle.v). Like other locative relations, the Figure may be any of a movable entity, an immovable entity, or an event.\n\nThe hand around the sword-hilt was no less impressive than the sword .\n\nThe drug war straddles the border of the US and Mexico .\n\nThis frame resembles the Adorning frame, in that both involve a Figure \"covering\" some Ground, but the Surrounding frame differs in that the Profiled_region is not coextensive with the Ground, as it is in the Adorning frame, and, in fact, unusually for a locative relation, the Ground entity is normally smaller than the Figure. For this reason, the verbs of this frame are often used in the passive (restoring the normal relationship of stative subjects to oblique elements).\n\nIn addition to several lexical units of this frame originating as metaphorical extentions of much more specific posture descriptions (straddle.v, astride.prep), this frame is itself used in a productive metaphor, involving abstract entities metaphorically \"impinging\" on other entities (in terms of derivative similarity, control, etc.), as in the following:\n\nthat led to Dolce and Gabbana to base their autumn/winter D and G collection around her style in 2008\n\nBut he discovered that the literary world was a battlefield— mined with hatred, rimmed with snipers.\n\nCountless legends sprung up around the knight.\n\nCommon abstract entities that serve as Figure include emotions ('the hopelessness surrounding them'), as well as theories, arguments, and collective philosophies ('Ageism surrounds us, but passes largely unnoticed').\nThis metaphor arises from the normal invited implicature of this frame that the Figure may physically impinge on the Ground, either protecting it, or limiting its motion, or even supporting it.",
+      "category": "Location, posture, and states"
+    },
+    {
+      "name": "Attaching",
+      "id": "197",
+      "definition": "The Attaching frame covers two situations: a scene in\nwhich somebody causes one thing to be physically connected to\nsomething else; or a scene in which somebody causes two things to be\nconnected to each other. In the first, the frame includes an\nAgent who attaches an Item to a Goal by\nmanipulating a Connector, creating an asymmetric relationship\nbetween the Item and the Goal. In the second, the\nAgent attaches two Items to each other, where each\nserves as a Goal for the other, creating a symmetric\nrelationship between the two Items. In both cases, the\nConnector remains to bind the two entities (either\nItem and Goal, or two Items), without\ncreating a new entity.\n\nThe robber tied Harry to the chair.\n\nMake sure you bind his wrists as tightly as possible.",
+      "category": "Existence and physical change"
+    },
+    {
+      "name": "Cause_change_of_strength",
+      "id": "1781",
+      "definition": "An Agent causes a Patient to be more strong, often resulting in something that is more secure and safe.\n\nLocal Serbs are strengthening their grip on a narrow corridor along the Sava River between two large Serbian areas.",
+      "category": "Existence and physical change"
+    },
+    {
+      "name": "Cause_temperature_change",
+      "id": "334",
+      "definition": "In this frame, an Agent changes the temperature of an Item. A Temperature_goal can specify the desired temperature. A Temperature_change can also be indicated. The Temperature_start indicates the initial temperature.\n\nMargaret Anne chilled the salad to 30 degrees.\n\nHeat the water 30 degrees.",
+      "category": "Existence and physical change"
+    },
+    {
+      "name": "Cause_to_fragment",
+      "id": "414",
+      "definition": "An Agent suddenly and often violently separates the Whole_patient into two or more smaller Pieces, resulting in the Whole_patient no longer existing as such. Several lexical items are marked with the semantic type Negative, which indicates that the fragmentation is necessarily judged as injurious to the original Whole_patient.\n\nCompare this frame with Damaging, Render_non-functional, and Removing.\n\nHe ripped up the letter faster than you can say \"Jack Robbins\". INI\n\nDon't go in there or you 'll be torn to bits! CNI\n\nShe shattered the vase with a casual backhand blow to make it look like there had been a struggle. INI\n\nTear into 6\" strips, each about one inch wide, then bake at 400. CNI CNI",
+      "category": "Existence and physical change"
+    },
+    {
+      "name": "Ceasing_to_be",
+      "id": "2104",
+      "definition": "An Entity ceases to exist.\n\nEntire platoons have mysteriously vanished from battle, leaving enemy weapons to slice through empty air.",
+      "category": "Existence and physical change"
+    },
+    {
+      "name": "Creating",
+      "id": "319",
+      "definition": "A Cause leads to the formation of a Created_entity.\n\nDr. Frankenstein created a monster.",
+      "category": "Existence and physical change"
+    },
+    {
+      "name": "Cutting",
+      "id": "265",
+      "definition": "An Agent cuts a Item into Pieces using an Instrument (which may or may not be expressed).\n\nAt the ceremony, the CEO cut the red ribbon hanging across the main entrance into a glorious confetti.",
+      "category": "Existence and physical change"
+    },
+    {
+      "name": "Destroying",
+      "id": "417",
+      "definition": "A Destroyer (a conscious entity) or Cause (an event, or an entity involved in such an event) affects the Patient negatively so that the Patient no longer exists.\n\nAn asteroid obliterated the dinosaurs.",
+      "category": "Existence and physical change"
+    },
+    {
+      "name": "Filling",
+      "id": "59",
+      "definition": "These are words relating to filling containers and covering areas with some thing, things or substance, the Theme. The area or container can appear as the direct object with all these verbs, and is designated Goal because it is the goal of motion of the Theme. Corresponding to its nuclear argument status, it is also affected in some crucial way, unlike goals in other frames.\n\nLionel Hutz coated the wall with paint.",
+      "category": "Existence and physical change"
+    },
+    {
+      "name": "Grinding",
+      "id": "351",
+      "definition": "In this frame a Grinder or Grinding_cause causes a Patient to be broken into smaller pieces. A Result or Goal can be present.\n\nBill ground the coffee beans into a fine powder.",
+      "category": "Existence and physical change"
+    },
+    {
+      "name": "Ontogeny",
+      "id": "2693",
+      "definition": "An Entity develops from a Prior_state to a Post_state. The Entity can also be represented by an entity-denoting adjective which is labeled Domain as shown in the first example below. NOTE: This frame is not intended for the evolution of an entire species, but rather the development of a single organism.\n\nYesterday we learned about neural development.\n\nSherman studies nervous system development in toddlers.\n\nThe researchers were studying the development of hair cells.\n\nThis small bud will grow into a flower someday soon.",
+      "category": "Existence and physical change"
+    },
+    {
+      "name": "Separating",
+      "id": "15",
+      "definition": "These words refer to separating a Whole into Parts, or separating one part from another. The separation is made by an Agent or Cause and may be made on the basis of some Criterion.\n\nI divided the class into groups in alphabetical order .",
+      "category": "Existence and physical change"
+    },
+    {
+      "name": "Setting_fire",
+      "id": "283",
+      "definition": "This frame describes either the creation of a Flame by a Kindler or non-sentient Cause, or the igniting of Flammables by a Kindler or a Cause.\n\nTaliban militants recently set fire to several schools.\n\nThe fire ignited. CNI",
+      "category": "Existence and physical change"
+    },
+    {
+      "name": "Soaking",
+      "id": "333",
+      "definition": "In this frame, an Agent places the Theme in the Medium for an extended period of time, with the intent that the Theme will be affected by and absorb some of the Medium.\n\nEllen soaked the beans in the water for 30 seconds.",
+      "category": "Existence and physical change"
+    },
+    {
+      "name": "Activity_finish",
+      "id": "165",
+      "definition": "An Agent finishes an Activity, which can no longer logically continue. This frame is a subframe of Activity.\n\nJason completed grading the papers late Sunday night.\n\nUpon completion of the final exam, Ava tossed out her notes.",
+      "category": "Activity phases"
+    },
+    {
+      "name": "Activity_start",
+      "id": "146",
+      "definition": "An Agent initiates the beginning of an ongoing Activity in which he will be continuously involved.\n\nAt the same time, city-states began to grow in influence on the southern Greek mainland.\n\nNaturally, I started crying to get out of work.",
+      "category": "Activity phases"
+    },
+    {
+      "name": "Arranging",
+      "id": "921",
+      "definition": "An Agent puts a complex Theme into a particular Configuration, which can be a proper order, a correct or suitable sequence, or a spatial position.\n\nHe arranged the elements in the pattern that we now call the periodic table.\n\nTry to order them by importance. CNI",
+      "category": "Purposeful action and event control"
+    },
+    {
+      "name": "Assistance",
+      "id": "391",
+      "definition": "A Helper benefits a Benefited_party by enabling the culmination of a Goal that the Benefited_party has. A Focal_entity that is involved in reaching the Goal may stand in for it.\n\nThis Frame has unique Frame-to-Frame Relations: it inherits from and uses the Intentionally_act frame. This is atypical of FrameNet's frame relations.\n\nWill you help the Government find your brother?\n\nMaybe Stephen should assist him with the last manuscript.\n\nThey helped me psychologically to overcome the physical loss I had suffered.\n\nYou have helped him tremendously by showing him how to stand up for himself and by being his friend.\n\nBy bringing assistance to his troops wherever they were in trouble he aided them greatly.",
+      "category": "Purposeful action and event control"
+    },
+    {
+      "name": "Attempt",
+      "id": "116",
+      "definition": "An Agent attempts to achieve a Goal. The Outcome may also be mentioned explicitly.\n\nJohn attempted to climb Mt. Everest.\n\nIt was another failed attempt to climb Mt. Everest.",
+      "category": "Purposeful action and event control"
+    },
+    {
+      "name": "Breaking_out_captive",
+      "id": "2665",
+      "definition": "An Agent brings about the end of a Theme's captivity at a Location_of_confinement in contravention of the plans or desires of a captor.\n\nHis accomplice freed him from Sing Sing prison thanks to his disguise.",
+      "category": "Purposeful action and event control"
+    },
+    {
+      "name": "Intentionally_act",
+      "id": "198",
+      "definition": "This is an abstract frame for acts performed by sentient beings. It exists mostly for FE inheritance.\n\nI carried out the deed easily .",
+      "category": "Purposeful action and event control"
+    },
+    {
+      "name": "Manipulation",
+      "id": "17",
+      "definition": "The words in this frame describe the manipulation of an Entity by an Agent. Generally, this implies that the Entity is not deeply or permanently physically affected, nor is it overall moved from one place to another.\n\nIan squeezed Mara's hand.\n\nA number of lexemes listed in this frame also occur in the Cause_motion frame (for example, push, yank). Only the non-motion uses of these words belong in this frame, e.g., combinations such as push at, push on, yank at.",
+      "category": "Purposeful action and event control"
+    },
+    {
+      "name": "Preventing_or_letting",
+      "id": "516",
+      "definition": "A Potential_hindrance or an Agent (via their actions) keeps an Event from taking place, or despite the possibility of prevent the Event, do not do so. Lexical units which indicate that the event is not prevented, e.g. allow.v, are marked with the semantic type \"Negative\". Some lexical units, like avert and avoid indicate that the Potential_hindrance or Agent would have been affected if the Event occurred.\n\nRain prevented the ball game from taking place.\n\nHe could have stopped the riot .\n\nThe government narrowly averted a coup .\n\nShe allowed more than a few mistakes to happen .\n\nTechnology has permitted firms to link together more closely.\n\nUnlike DOS , Windows lets you get on with something else when sending a fax.\n\nLiberalization allows easier entry into particular markets .\n\nMesh allows the water to circulate normally through the aquarium.\n\nUnlike in the Thwarting frame, the Potential_hindrance or Agent does not directly prevent the actions of an individual, but rather affects the world in such a way that an Event cannot occur.",
+      "category": "Purposeful action and event control"
+    },
+    {
+      "name": "Using",
+      "id": "1141",
+      "definition": "An Agent manipulates an Instrument in order to achieve a Purpose.\n\nFor cold conditions, we recommend that you use a heat gun or a hair dryer to make the adhesive work better.",
+      "category": "Purposeful action and event control"
+    },
+    {
+      "name": "Work",
+      "id": "1892",
+      "definition": "An Agent expends effort towards achieving a Goal. Alternatively, a Salient_entity involved in the Goal can be expressed in place of a Goal expression.\n\nIn addition, our organization will work on improving accountability in every department.\n\nIf somebody is working on the pipes of your house and you turn on the faucet hard, you get sand, junk.\n\nYou could see several students plugging away at the problem.\n\nAll the young medics worked tirelessly in the blister bunker.\n\nAll the young medics worked tirelessly in the blister bunker.",
+      "category": "Purposeful action and event control"
+    },
+    {
+      "name": "Commerce_buy",
+      "id": "171",
+      "definition": "These are words describing a basic commercial transaction involving a Buyer and a Seller exchanging Money and Goods, taking the perspective of the Buyer. The words vary individually in the patterns of frame element realization they allow. For example, the typical pattern for the verb BUY:\nBuyer buys Goods from Seller for Money.\n\nAbby bought a car from Robin for $5,000.",
+      "category": "Transfer and commerce"
+    },
+    {
+      "name": "Commerce_scenario",
+      "id": "82",
+      "definition": "Commerce is a situation in which a Buyer and a Seller have agreed upon an exchange of Money and Goods (possibly after a negotiation), and then perform the exchange, optionally carrying it out with various kinds of direct payment or financing or the giving of change.\n\nThe Seller indicates their willingness to give the Goods in their possession to a Buyer who would give them some amount of Money. The Seller may have already decided on the amount of money that they would require, in which case it is called the Asking price.\n\nThe Buyer also indicates their willingness to give an amount of money called an Offer to a Seller who would give them the Goods.\n\nNormally the process is begun by the Seller. The means by which the Seller indicates their wish to engage in an exchange are various, ranging from putting a price tag on an item on a store shelf, to advertizing, to communicating directly and specifically with a possible Buyer. In some cases, however, the process may be initiated by the Buyer indicating to a possible Seller that they would like to make an exchange.\n\nbuyer beware.",
+      "category": "Transfer and commerce"
+    },
+    {
+      "name": "Commerce_sell",
+      "id": "172",
+      "definition": "These are words describing basic commercial transactions involving a buyer and a seller exchanging money and goods, taking the perspective of the seller. The words vary individually in the patterns of frame element realization they allow. For example, the typical patterns for SELL: SELLER sells GOODS to BUYER for MONEY.\n\nRobin sold a car to Abby for $5,000.",
+      "category": "Transfer and commerce"
+    },
+    {
+      "name": "Giving",
+      "id": "139",
+      "definition": "A Donor transfers a Theme from a Donor to a Recipient. This frame includes only actions that are initiated by the Donor (the one that starts out owning the Theme). Sentences (even metaphorical ones) must meet the following entailments: the Donor first has possession of the Theme. Following the transfer the Donor no longer has the Theme and the Recipient does.\n\nBarney gave the beer to Moe.\n\n$300 was endowed to the university to build a new performing arts building.",
+      "category": "Transfer and commerce"
+    },
+    {
+      "name": "Losing",
+      "id": "2197",
+      "definition": "This frame describes a situation in which an Owner loses his or her Possession. The Owner may have failed to keep ownership of their Possession (i.e. robbery or gambling) or may have unintentionally misplaced their Possession.\n\nI misplaced my watch.\n\nHe lost his wedding ring while playing cards.",
+      "category": "Transfer and commerce"
+    },
+    {
+      "name": "Receiving",
+      "id": "411",
+      "definition": "A Recipient comes into possession of the Theme as a result of the joint action of the Donor and the Recipient. The Receiving frame like the Giving frame requires that the Donor first has possession of the Theme and that following the transfer, the Donorno longer has the Theme and the Recipient does.\n\nI recieved a box from him in the mail.",
+      "category": "Transfer and commerce"
+    },
+    {
+      "name": "Sending",
+      "id": "243",
+      "definition": "A Sender plans the Path (along with Source and Goal) of a Theme and places it in circumstances such that it travels along this Path under the power of some entity other than the Sender. This frame also has a Recipient distinct from the Goal, as both can be present:\n\nI sent the manuscript to England to Bill.\n\nI forwarded the grain to a dealer in Frankfurt.\n\nThis frame contains verbs that participate in the ditransitive construction, with a recipient as the direct object, as in the following:\n\nI sent Bill the manuscript.\n\nCertain Verbs in this Frame focus on the initial sending act, while others do not. For example, I sent it rapidly can either mean the act of sending was initiated quickly or that it moved quickly.\nHowever, the in following sentence: I exported/dispatched it rapidly, meaning that the act was begun quickly, both types of verbs are included.",
+      "category": "Transfer and commerce"
+    },
+    {
+      "name": "Taking",
+      "id": "410",
+      "definition": "An Agent removes a Theme from a Source so that the it is in the Agent's possession.\n\nMilton took the can of beer out of the refrigerator.",
+      "category": "Transfer and commerce"
+    },
+    {
+      "name": "Attack",
+      "id": "424",
+      "definition": "An Assailant physically attacks a Victim (which is usually but not always sentient), causing or intending to cause the Victim physical damage. A Weapon used by the Assailant may also be mentioned, in addition to the usual Place, Time, Purpose, Explanation, etc. Sometimes a location is used metonymically to stand for the Assailant or the Victim, and in such cases the Place FE will be annotated on a second FE layer.\n\nAs soon as he stepped out of the bar he was set upon by four men in ski-masks.\n\nIs he invading Iraq just to cover other shortcomings?\n\nThen Jon-O's forces ambushed them on the left flank from a line of low hills.",
+      "category": "Violence"
+    },
+    {
+      "name": "Killing",
+      "id": "590",
+      "definition": "A Killer or Cause causes the death of the Victim.\n\nJohn drowned Martha.",
+      "category": "Violence"
+    },
+    {
+      "name": "Rape",
+      "id": "127",
+      "definition": "The words in this frame describe situations in which the Perpetrator has sexual intercourse with the Victim forcibly (or by threatening the use of force) and without his or her consent.\n\nDoes the press make it more difficult for raped women to obtain justice?\n\nOn their third date he took her back to his surgery and raped her.",
+      "category": "Violence"
+    },
+    {
+      "name": "Being_pregnant",
+      "id": "2921",
+      "definition": "This frame describes the experience of expecting and bearing a child, from the perspective of the parent(s).",
+      "category": "Bodily activities"
+    },
+    {
+      "name": "Excreting",
+      "id": "270",
+      "definition": "An Excreter excretes Excreta.\n\nPrincipal Skinner burped on me.\n\nLenny and Karl pee three times a day.",
+      "category": "Bodily activities"
+    },
+    {
+      "name": "Grooming",
+      "id": "159",
+      "definition": "In this frame, an Agent engages in personal body care by grooming either a Patient or a Body_part. An Instrument can be used in this process as well as a Medium.\n\nShe washed the baby.",
+      "category": "Bodily activities"
+    },
+    {
+      "name": "Ingestion",
+      "id": "263",
+      "definition": "An Ingestor consumes food or drink (Ingestibles), which entails putting the Ingestibles in the mouth for delivery to the digestive system. This may include the use of an Instrument. Sentences that describe the provision of food to others are NOT included in this frame.\n\nThe wolves devoured the carcass completely.",
+      "category": "Bodily activities"
+    },
+    {
+      "name": "Recovery",
+      "id": "51",
+      "definition": "These words describe the recovery or healing of a Patient from an Affliction without reference to the influence of any Treatment or Healer (see the Cure frame).\n\nMy injuries had not yet completely healed.\n\nHenley MP Michael Heseltine, recovering from a heart attack got a very public get well card.",
+      "category": "Bodily activities"
+    },
+    {
+      "name": "Sleep",
+      "id": "264",
+      "definition": "The Sleeper stays in an altered state of consciousness with greatly reduced external awareness.\n\nWe slept.",
+      "category": "Bodily activities"
+    },
+    {
+      "name": "Waking_up",
+      "id": "295",
+      "definition": "A Sleeper transitions from a state of consciousness where they are largely unaware of their environment to a wakeful state.\n\nWilliam awoke from a dream.",
+      "category": "Bodily activities"
+    },
+    {
+      "name": "Cause_to_perceive",
+      "id": "2161",
+      "definition": "An Agent, Actor, Entity, or Medium causes a Phenomenon to be perceived by a Perceiver. With an Actor, Entity, or Medium, the Perceiver is usually unspecified.\n\nAileen showed Rob the book.\n\nHe exhibited great interest in the project.\n\nThe second scene depicts Dad holding the ball for a place kick.\n\nThe economy is showing signs of growth.\n\nNB: This may change in the future, but as of now this frame subsumes three closely-related cause/perceiver alternations: a.) perception of a specific Perceiver caused by an Agent, b.) perception of some implicit audience caused, possibly unintentionally, by an Actor, and c.) perception of some implicit audience caused by a Medium or Entity. Perhaps this frame is too broad - the different subject FEs seem to all indicate different ways of \"showing.\"",
+      "category": "Perception and visibility"
+    },
+    {
+      "name": "Hiding_objects",
+      "id": "1673",
+      "definition": "An Agent causes a Hidden_object to become perceptually inaccessible to potential perceivers by placing it in a Hiding_place or putting in place an Obstruction that screens the object.\n\nTherefore, as I passed the school, I hid the gun and holster in the mailbox\n\nGruenwald hid the money at a local garbage dump then retrieved it the following morning.\n\nIn later books Harry often tries to hide his scar with his hair.",
+      "category": "Perception and visibility"
+    },
+    {
+      "name": "Locating",
+      "id": "792",
+      "definition": "A Perceiver determines the Location of a Sought_entity within a Ground.\n\nKim found his hat on the far side.",
+      "category": "Perception and visibility"
+    },
+    {
+      "name": "Perception",
+      "id": "8",
+      "definition": "A Perceiver perceives a Phenomenon. The general Perception frame is an inherited background to all frames that have to do with some sentient being responding to changes in the environment, independently of the sensory modalities. The inheriting frames may specify the modalities (see, hear, taste, smell), or may emphasize the experiences or acts of the perceiver (peek, eavesdrop), or the properties of the perceived phenomena (clank, rattle, thump).",
+      "category": "Perception and visibility"
+    },
+    {
+      "name": "Perception_active",
+      "id": "66",
+      "definition": "This frame contains perception words whose perceivers intentionally direct their attention to some entity or phenomenon in order to have a perceptual experience. For this reason we call the perceiver role in this frame Perceiver_agentive.\n\nShe gazed upon him fondly.\n\nComparing the Perception_active frame to the Perception_experience frame, we note that for some modalities there are different lexical items in each frame. For instance, whereas Perception_active contains the verb phrase look at, Perception_experience contains see. For other sense modalities, we find the same lexical item in both frames. To illustrate, consider the verb smell.\n\nThis first sentence exemplifies the Perception_active use of the verb smell:\n\nSmell this to see if it's fresh.CNI\n\nThis second sentence exemplifies its Perception_experience sense:\n\nI smell something rotten.",
+      "category": "Perception and visibility"
+    },
+    {
+      "name": "Sensation",
+      "id": "71",
+      "definition": "This frame contains nouns that refer to sensations in different modalities. The FE Source is used for the phenomenon that gives rise to the sensation in question. The FE Percept is used for the characteristic quality of the sensation. In cases of veridical perception these are not typically distinguished from one another; we use the FE Percept as the default in these cases. With some nouns in this frame it is possible to express the being who experiences the sensation, or the part of the body of such a being. We mark such expressions with the FEs Perceiver_passive and Body_part, respectively. (The -passive part of this label serves to distinguish this FE from the Perceiver-Agentive FE used in other frames.)\n\nThe huge sand dunes, perpetually changing, make for a surreal sight.\n\nEndill heard the noise of glass smashing, plaster crumbling and furniture being broken.\n\nThe feel of his strong fingers enclosing her small palm came as something of a shock to her system.",
+      "category": "Perception and visibility"
+    },
+    {
+      "name": "Assessing",
+      "id": "519",
+      "definition": "An Assessor examines a Phenomenon to figure out its Value according to some Feature of the Phenomenon. This Value is a factor in determining the acceptability of the Phenomenon. In some cases, a Method (implicitly involving an Assessor) is used to determine the Phenomenon's Value.\n\nEach company is then evaluated for their earning potential. CNI\n\nFrom the evidence of the pilot studies the risk of damage to the test subjects was rated too high to continue. CNI\n\nHe weighed his options carefully.",
+      "category": "Cognition and judgment"
+    },
+    {
+      "name": "Awareness",
+      "id": "19",
+      "definition": "A Cognizer has a piece of Content in their model of the world. The Content is not necessarily present due to immediate perception, but usually, rather, due to deduction from perceivables. In some cases, the deduction of the Content is implicitly based on confidence in sources of information (believe), in some cases based on logic (think), and in other cases the source of the deduction is deprofiled (know).\n\nYour boss is aware of your commitment.\n\nNote that this frame is undergoing some degree of reconsideration. Many of the targets will be moved to the Opinion frame. That frame indicates that the Cognizer considers something as true, but the Opinion (compare to Content) is not presupposed to be true; rather it is something that is considered a potential point of difference, as in the following:\n\nI think that you are awesome.\n\nIn the uses that will remain in the Awareness frame, however, the Content is presupposed.\n\nThis frame is also distinct from the Certainty frame, in that it does not profile the relationship of the Cognizer to the Content, but rather presupposes it. In Certainty, the Degree of confidence or certainty is expressible as a separate frame element, as in the following:\n\nShe absolutely knew that he would be there .",
+      "category": "Cognition and judgment"
+    },
+    {
+      "name": "Choosing",
+      "id": "352",
+      "definition": "A Cognizer decides upon the Chosen (either an item or a course of action) out of a set of Possibilities . The Cognizer may have an Inherent_purpose or a Larger_purpose for the Chosen.\nOften an Explanation, which serves as the basis of the choice, is given.\n\nThe council picked you out of all the pilots available to head this mission.\n\nNo one would choose to live in such squalor.\n\nIf no judge was unanimously selected in the previous round, play rock-paper-scissors pairwise. CNI",
+      "category": "Cognition and judgment"
+    },
+    {
+      "name": "Cogitation",
+      "id": "22",
+      "definition": "A person, the Cognizer, thinks about a Topic over a period of time. What is thought about may be a course of action that the person might take, or something more general.\n\nThe men were silently mulling over the proposition of committing an assassination",
+      "category": "Cognition and judgment"
+    },
+    {
+      "name": "Opinion",
+      "id": "1412",
+      "definition": "A Cognizer holds a particular Opinion, which may be portrayed as being about a particular Topic.\n\nJohn thinks that it looks better back .\n\nWell, my opinion about that is none of your business.\n\nWhat 's your take on the recent oil crisis ?\n\nYour view of Smithers as an excellent secretary is not shared by the rest of the UN.",
+      "category": "Cognition and judgment"
+    },
+    {
+      "name": "Contrition",
+      "id": "382",
+      "definition": "An Experiencer feels bad about a choice, an Action, or a failure to do something, which they now consider to have been a mistake or wrong. The emotional state of the Experiencer may be showing in gestures or facial expressions, viz. an Expressor.\n\nSmithers did not repent of his crime.\n\nIt is God who rejoices at the repentance of his sinner.",
+      "category": "Emotions"
+    },
+    {
+      "name": "Emotions",
+      "id": "1712",
+      "definition": "An Experiencer has a particular emotional State, which may be described in terms of a specific Stimulus that provokes it, or a Topic which categorizes the kind of Stimulus. Rather than expressing the Experiencer directly, it may (metonymically) have in its place a particular Event (with participants who are Experiencers of the emotion) or an Expressor (a body-part of gesture which would give an indication of the Experiencer's state to an external observer).",
+      "category": "Emotions"
+    },
+    {
+      "name": "Affirm_or_deny",
+      "id": "2974",
+      "definition": "A Speaker uses language to affirm or deny the truth of a Message to some Addressee. Instead of (or in addition to) a Speaker, a Medium may also be mentioned. Likewise, a Topic may be stated instead of a Message.\n\nShe affirmed her loyalty to the cause.\n\nHe denied that he had ever believed in the existence of God.\n\nBBC News confirmed the story about the refugees.",
+      "category": "Communication and teaching"
+    },
+    {
+      "name": "Communication",
+      "id": "6",
+      "definition": "A Communicator conveys a Message to an Addressee; the Topic and Medium of the communication also may be expressed. This frame includes no specification of the method of communication (speech, writing, gesture, etc.). This frame and the frames that inherit the general Communication frame can add elaboration to the Medium in a variety of ways (in French, on the radio program, in a letter) or to the Manner of communication (babble, rant, shout, whisper). There are also frames related to Communication that either do not inherit all of the FEs of this frame or do not inherit them in a straightforward manner (such as Conversation, in which Communicator and Addressee alternate roles, and are often expressed by a single, plural NP).\n\nLet's hope it did n't have time to communicate any of its findings to its overlords.\n\nNB: For many words in this domain (those which do not inherently ascribe cognitive/social processes to a Communicator, position a statement within a conversation, or specify Medium in detail), there is a metaphorical usage which maps Communication onto an alternate POV of Becoming_aware, with corresponding maps for frames related to Communication. This metaphor is most felicitous with Means or Medium subjects, which are mapped onto the Evidence FE of Becoming_aware. In many cases this metaphor maps Communication onto the Evidence frame, but not always. Some words from the Communication domain are listed in the Evidence frame since they are deemed to be lexicalized.\n\nA flick of his gaze toward the doorway told me what he really wanted. (METAPHOR)\n\nThis painting really speaks to me. INI (MET)\n\nPutting his arm around her protectively achieved nothing but announcing to their captors their vulnerability. (MET)\n\nIt says a lot that he did n't come back. INI (MET)",
+      "category": "Communication and teaching"
+    },
+    {
+      "name": "Education_teaching",
+      "id": "111",
+      "definition": "This frame contains words referring to teaching and the participants in teaching. A Student comes to learn either about a Subject; a Skill; a Precept; or a Fact as a result of instruction by a Teacher.\n\nSome of the nouns (schoolmaster, -mistress) in this frame refer to administrative positions and do not take relevant frame elements; these will be moved.\n\nDad taught me that if you work hard, you will be OK - no matter what happens.\n\nWhat Our Cat taught Me About Marketing!\n\nFor two years she taught me French\n\nMom and Dad taught me not to bullshit, because it always\ncame back to bite me in the ass, without fail.\n\nA young swiss girl up in a swiss chalet taught me how to yodel.\n\nYoung Murdock later met a blind martial arts master known as Stick, who taught him how to use his augmented senses and trained him as a fighter.\n\nMaria, a woman studying to be a nun is sent from her convent to be the governess of the seven children of a widowed naval captain\n\nFrame-Element relations:\n\nSeveral Frame element relations hold in this frame. There is a core-set {Material, Teacher} (possibly also including Institution); these FE's can fill the subject slot of the teach-type verbs.\nThere is another core-set {Precept, Subject, Skill, Fact, Role} to do with what is learnt. In addition, the FE Qualification may occur with Subject and Role\n\nMy sister is studying for a maths degree to be a teacher\n\nShe's studying maths to be a teacher .\n\nPhrases expressing Qualification also very often include information about the Subject (see below), which is to be annotated on the second layer.\n\nBill is studying for a BS in physics/a maths degree.\n\nBill is studying for a BS in physics/a maths degree.",
+      "category": "Communication and teaching"
+    },
+    {
+      "name": "Justifying",
+      "id": "512",
+      "definition": "An Agent has done or omitted to do an Act or is responsible for the obtaining of a State_of_affairs, which a Judge deems to constitute a violation of an obligation or a moral guideline. The Agent gives a Reason why the Act or omission or State_of_affairs was licit despite appearances.\n\nNOTE: There is a consistent metaphorical conception of justifying as defending. Words in the defending frame can also be used in the justifying frame.\n\nKim failed to fully justify his decision.",
+      "category": "Communication and teaching"
+    },
+    {
+      "name": "Reading_activity",
+      "id": "2836",
+      "definition": "A Reader visually examines a Text, typically in a linear order, to understand its content. In place of the Text, a Topic may be mentioned.\n\nShe ca n't read . INI\n\nThey read the bible nightly .\n\nI 've read about you !\n\nThis frame differs from the Reading_perception frame, which obligatorily focuses on the perceptual and cognitive interpretive aspects of reading; unlike Reading_activity, targets in Reading_perception require explicit mention of the Text being examined. While Reading_activity is broad enough to cover the same circumstances as Reading_perception, it also covers situations where reading is contrasted merely with another task or leisure activity, when reading is considered generically, and when the Topic unifying the reading activity replaces mention of a Text.\n\nAdditionally, this frame differs from Hearsay in that Reading_activity is focused on what the Reader is agentively doing, whereas in Hearsay, the focus is on what the Hearer knows and how they know it. As a result, most valences are unambiguous: full clause complements for the Message point to the Hearsay frame, while Text or lack of any complement indicates the Reading_activity frame. The only overlap is in the case of Topic, where the frames can be still distinguished by factivity of the Topic. In other words, read.v used in the Hearsay frame, just like hear.v in the Hearsay frame, when used with a Topic, indicates clearly that there is some specific fact related to the Topic that the reader or hearer now knows and understands. Thus the first and second of the following sentences belong to Hearsay, the last to Reading_activity:\n\nYes, I read about how you won teacher of the year .\n\nI just read about the accident .\n\nI was reading about dinosaurs all day.",
+      "category": "Communication and teaching"
+    },
+    {
+      "name": "Suasion",
+      "id": "89",
+      "definition": "A Speaker succeeds in getting an Addressee to believe or plan to execute the Content the Speaker has in mind. In most cases, the information is related to some course of action for the Addressee, and the words of this frame imply that the Addressee has formed an intention to act consistently with the Content. There is no implication that the Addressee actually acts upon the intention formed. In the case of convince and persuade, the act that the Speaker wishes the Addressee to perform can be the adoption of a belief, which may be expressed as a that-clause or as an of-PP complement.\n\nThis frame differs from Attempt_suasion in that in Suasion, the Addressee has changed their mind in accord with the Speaker's wishes, whereas in Attempt_suasion, the only implication is that the Speaker communicates with the intent of changing the mind of the Addressee.\n\nThis Frame has unique Frame-to-Frame Relations: it inherits from and uses the Eventive_cognizer_affecting frame. This is atypical of FrameNet's frame relations.\n\nAt one point, Walter tries to convince his wife that he has had a story accepted by BBC Radio.\n\nThey invaded the bridge, but were dissuaded from further action by the captain.",
+      "category": "Communication and teaching"
+    },
+    {
+      "name": "Text_creation",
+      "id": "278",
+      "definition": "An Author creates a Text, either written, such as a letter, or spoken, such as a speech, that contains meaningful linguistic tokens, and may have a particular Addressee in mind. The Text may include information about its topic, although the latter is not an FE in this frame.\n\nI penned a letter concerning racism to Congress.\n\nThe brothers said not two words to each other.\n\nJot any notes you need below the line in red pen only.",
+      "category": "Communication and teaching"
+    }
+  ]
+}

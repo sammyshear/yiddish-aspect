@@ -1,0 +1,5 @@
+word,prefix,verb,speaker,context_before_role,context_before,utterance,context_after,context_after_role,match_index
+tsuzamenkumen,tsu,zamenkumen,Lee Shuldman,interviewer,vos ir gedenkt?,"uh, di tsuzamenkumen fleg zayn, me fleg kumen, eh, yedn shabes zikh tsuzamenkumen.","me flegt, eh, makhn kartofl mit hering, me fleg shpiln in kortn,",interviewee,1
+tsuzamenkumen,tsu,zamenkumen,Lee Shuldman,interviewer,vos ir gedenkt?,"uh, di tsuzamenkumen fleg zayn, me fleg kumen, eh, yedn shabes zikh tsuzamenkumen.","me flegt, eh, makhn kartofl mit hering, me fleg shpiln in kortn,",interviewee,2
+tsuzamenkumen,tsu,zamenkumen,Lee Shuldman,interviewee,"me flegt, eh, makhn kartofl mit hering, me fleg shpiln in kortn,","me flegt, eh, me flegt zikh tsuzamenkumen zeyer oft. un nakher, uh, flegt do&lt;kh&gt; zayn simkhes:",brisn un khasenes un bar-mitsves.,interviewee,1
+tsuzamenkumen,tsu,zamenkumen,Lee Shuldman,interviewee,brisn un khasenes un bar-mitsves.,"flegt men zikh tsuzamenkumen zeyer oft, ye, un me flegt makhn, eh, DINNER un me flegt makhn","eh, farshi- s'iz, m- ye.",interviewee,1

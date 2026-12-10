@@ -1,0 +1,4 @@
+word,prefix,verb,speaker,context_before_role,context_before,utterance,context_after,context_after_role,match_index
+farmegn,far,megn,Arie Gilinski,interviewee,"un me meg nemen oyf zikh nor vos me ken trogn in hant, mer nit.","un di iberike farmegn zol men iberlozn, nit farshlisn di tir.","un di daytshn hobn ongeklept a tsetl oyf di tirn ""DEUTSCH farmegn"".",interviewee,1
+farmegn,far,megn,Arie Gilinski,interviewee,"un di iberike farmegn zol men iberlozn, nit farshlisn di tir.","un di daytshn hobn ongeklept a tsetl oyf di tirn ""DEUTSCH farmegn"".",dos heyst az zey nemen dos tsu.,interviewee,2
+farmegn,far,megn,Nina Zlatkin,interviewee,"nor me firt aykh in a lager.""",hobn zey im avekgegebn dem gantsn farmegn &lt;z-&gt; bahaltn.,"du,",interviewer,2

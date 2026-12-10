@@ -1,0 +1,21 @@
+{
+  "verb_tag": [
+    "Movement",
+    "Location, posture, and states",
+    "Existence and physical change",
+    "Activity phases",
+    "Purposeful action and event control",
+    "Transfer and commerce",
+    "Violence",
+    "Bodily activities",
+    "Perception and visibility",
+    "Cognition and judgment",
+    "Emotions",
+    "Communication and teaching"
+  ],
+  "perfective": [
+    "TRUE",
+    "FALSE",
+    "uncertain"
+  ]
+}

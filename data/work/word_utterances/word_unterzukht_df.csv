@@ -1,0 +1,3 @@
+word,prefix,verb,speaker,context_before_role,context_before,utterance,context_after,context_after_role,match_index
+unterzukht,unter,zukht,Nina Zlatkin,interviewee,di S.S.,"tsk, un az m'hot undz shoyn unterzukht...",di froy? di froy?,interviewer,1
+unterzukht,unter,zukht,Nina Zlatkin,interviewer,di froy? di froy?,UNK dortn... un az m'hot undz shoyn unterzukht...,"un m'hot oysgezen vi meshugoim, mit opgeshorene kep, mit a shvartse kleyd.",interviewee,1

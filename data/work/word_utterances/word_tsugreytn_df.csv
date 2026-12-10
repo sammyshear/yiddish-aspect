@@ -1,0 +1,5 @@
+word,prefix,verb,speaker,context_before_role,context_before,utterance,context_after,context_after_role,match_index
+tsugreytn,tsu,greytn,Lee Shuldman,interviewee,"tsu makhn ful dem kesl,","un tsugreytn, sheyln kartofl, un tsugreytn, helfn dortn di kekhin mit, mit di andere in kikh.","un, eh, dortn...",interviewee,1
+tsugreytn,tsu,greytn,Lee Shuldman,interviewee,"tsu makhn ful dem kesl,","un tsugreytn, sheyln kartofl, un tsugreytn, helfn dortn di kekhin mit, mit di andere in kikh.","un, eh, dortn...",interviewee,2
+tsugreytn,tsu,greytn,Mayer Abramovitch,interviewee,"tsu erhoyln zikh a bisl, azoy tsu zogn.",un take in dem hotel flegn mir tsugreytn,"flegn mir tsugreytn farsheydene zakhn tsum teater tsu shpiln,",interviewee,1
+tsugreytn,tsu,greytn,Mayer Abramovitch,interviewee,un take in dem hotel flegn mir tsugreytn,"flegn mir tsugreytn farsheydene zakhn tsum teater tsu shpiln,",oy s'geven dortn,interviewee,1

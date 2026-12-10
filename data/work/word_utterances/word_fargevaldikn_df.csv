@@ -1,0 +1,3 @@
+word,prefix,verb,speaker,context_before_role,context_before,utterance,context_after,context_after_role,match_index
+fargevaldikn,far,gevaldikn,Nina Zlatkin,interviewee,"az zey zaynen arayngegangen, di rusn oykhet,",flegn zey khapn froyen un zey flegn fargevaldikn.,di rusn?,interviewer,1
+fargevaldikn,far,gevaldikn,Nina Zlatkin,interviewee,vayle m'hot nit gekent aroysgeyn.,"ir veyst dokh, &lt;iz&gt; dortn di daytshn, zey flegn fargevaldikn... di rusishe.","di rusishe, nisht keyn daytshn?",interviewer,1

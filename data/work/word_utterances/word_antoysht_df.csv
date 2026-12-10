@@ -1,0 +1,5 @@
+word,prefix,verb,speaker,context_before_role,context_before,utterance,context_after,context_after_role,match_index
+antoysht,ant,oysht,Fanny Portnoy,interviewee,un eh,"dos iz shoyn gevorn, dan hobn mir zikh antoysht.",dan hobn mir zikh in gantsn antoysht. di yugnt iz gevorn in gantsn a- antoysht. me hot dokh zibn yor gehoft,interviewee,1
+antoysht,ant,oysht,Fanny Portnoy,interviewee,"dos iz shoyn gevorn, dan hobn mir zikh antoysht.",dan hobn mir zikh in gantsn antoysht. di yugnt iz gevorn in gantsn a- antoysht. me hot dokh zibn yor gehoft,"mir hobn ge- mir hobn gehoft az zey kumen, vet dos zayn",interviewee,1
+antoysht,ant,oysht,Fanny Portnoy,interviewee,"dos iz shoyn gevorn, dan hobn mir zikh antoysht.",dan hobn mir zikh in gantsn antoysht. di yugnt iz gevorn in gantsn a- antoysht. me hot dokh zibn yor gehoft,"mir hobn ge- mir hobn gehoft az zey kumen, vet dos zayn",interviewee,2
+antoysht,ant,oysht,Fanny Portnoy,interviewee,an ander lebn far undz.,mir hobn zikh antoysht in gantsn fun dem,un eh d-,interviewee,1

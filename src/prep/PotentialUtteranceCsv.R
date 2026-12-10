@@ -3,6 +3,8 @@ library(stringr)
 library(dplyr)
 library(readr)
 
+source(here::here("src/prep/AnnotationExtras.R"), local = TRUE)
+
 clean_speakers <- function(my_csv) {
   my_df <- read_csv(my_csv, col_types = "ccc")
   my_df <- my_df |>
@@ -61,16 +63,16 @@ clean_speakers <- function(my_csv) {
 }
 
 match_utterances <- function(my_df) {
-  # filter to regex, but remove known unwanted matches (i.e. tsuzamen)
-  my_new_df <- my_df |>
-    filter(
-      str_detect(utterance, "\\b(oys|op|oyf|far|tse|der|tsu|ayn|ba)(\\w{2,}(n|t))\\b") # nolint: line_length_linter
-    ) |>
-    filter_out(
-      str_detect(utterance, "\\btsuzamen\\b") # nolint: object_usage_linter.
-    )
+  excluded_word_pattern <- paste0(
+    "\\b(?:tsuzamen|ban(?:en)?|badoyern|antisemitn?|bakant|",
+    "\\w+(?:shaft|keyt|heyt|hayt|erin)|barakn|banditn?|oysern?|",
+    "tseykhn|fartroyert|tseltn?|derinen|tsevishn|farsht|balet|",
+    "onderhalbn|farzamlungen)\\b"
+  )
 
-  my_new_df
+  my_df |>
+    filter(str_detect(utterance, prefixed_verb_pattern)) |>
+    filter_out(str_detect(utterance, excluded_word_pattern))
 }
 
 matched <- match_utterances(clean_speakers("data/pre/merged.csv"))

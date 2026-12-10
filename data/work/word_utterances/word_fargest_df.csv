@@ -1,0 +1,4 @@
+word,prefix,verb,speaker,context_before_role,context_before,utterance,context_after,context_after_role,match_index
+fargest,far,gest,Lee Shuldman,interviewee,"eh,","me ken afile nit, es fargest zikh. me vert elter un s'fargest zikh.","un efsher vilt zikh fargesn, ikh veys nit, tsi es vilt zi- uh, es fargest zikh keyn mol, ober a sakh zakhn vert oysge-",interviewee,1
+fargest,far,gest,Lee Shuldman,interviewee,"eh,","me ken afile nit, es fargest zikh. me vert elter un s'fargest zikh.","un efsher vilt zikh fargesn, ikh veys nit, tsi es vilt zi- uh, es fargest zikh keyn mol, ober a sakh zakhn vert oysge-",interviewee,2
+fargest,far,gest,Lee Shuldman,interviewee,"me ken afile nit, es fargest zikh. me vert elter un s'fargest zikh.","un efsher vilt zikh fargesn, ikh veys nit, tsi es vilt zi- uh, es fargest zikh keyn mol, ober a sakh zakhn vert oysge-","BLOCKt, az, eh,",interviewee,2

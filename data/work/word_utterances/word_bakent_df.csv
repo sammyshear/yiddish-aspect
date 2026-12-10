@@ -1,0 +1,12 @@
+word,prefix,verb,speaker,context_before_role,context_before,utterance,context_after,context_after_role,match_index
+bakent,ba,kent,Fanny Portnoy,interviewee,"in eh, in Kanade, un fun Kanade iz er gekumen in eh, in di STATES","un eh, mir hobn zikh bakent, un in a halb yor arum hobn mir khasene gehat, glay-",vu iz geven di khasene?,interviewer,1
+bakent,ba,kent,Fanny Portnoy,interviewee,un ikh,"un mir hob, mir hobn zikh bakent mit a rusishne doktor velkher flegt nemen undzere kranke",in a shpitol.,interviewee,1
+bakent,ba,kent,Lee Shuldman,interviewee,"un zi iz, hot khasene gehat dortn, un ikh bin gekumen ir VISITn,",un ikh hob zikh bakent mit mayn man.,"er hot mir gezen un m'hot zikh azoy bakent,",interviewee,1
+bakent,ba,kent,Lee Shuldman,interviewee,un ikh hob zikh bakent mit mayn man.,"er hot mir gezen un m'hot zikh azoy bakent,",un ikh bin &lt;ts-&gt;...,interviewee,1
+bakent,ba,kent,Lee Shuldman,interviewee,"spn, in Bergen-Belzen","hob ikh bakent a bokher, a Lodzher. m'iz gegangen tantsn, hob ikh bakent im.",nakher...,interviewee,1
+bakent,ba,kent,Lee Shuldman,interviewee,"spn, in Bergen-Belzen","hob ikh bakent a bokher, a Lodzher. m'iz gegangen tantsn, hob ikh bakent im.",nakher...,interviewee,2
+bakent,ba,kent,Lee Shuldman,interviewee,"amolike mentshn zaynen, meydlekh hot nit gevust vos, eh, haynt veys men, vayle m'hot, eh...","iz, eh, nor kh'hob zikh bakent. m'iz gegangen tantsn. efsher hob ikh gehat a gefil tsu im, I DON'T KNOW.",nakher iz er avekgeforn nokh,interviewee,1
+bakent,ba,kent,Mayer Abramovitch,interviewee,eh zi mit di shvester hot dortn gehat a ROOM.,un dortn hobn mir zikh bakent. ikh bin gezesn a mol un,"un geshribn bay undz, iz gezesn un geshribn fun teater, farsheydene zakhn,",interviewee,1
+bakent,ba,kent,Nina Zlatkin,interviewer,"UNK far di khasene, in velekhe yor iz, hostu im bakent?","ehm, in velkhn yor hob ikh im bakent?","ikh hob im bakent mit, eh, ikh hob khasene gehat in,",interviewee,1
+bakent,ba,kent,Nina Zlatkin,interviewee,"ehm, in velkhn yor hob ikh im bakent?","ikh hob im bakent mit, eh, ikh hob khasene gehat in,","in akht un draysik, dakht zikh,",interviewee,1
+bakent,ba,kent,Nina Zlatkin,interviewee,"in akht un draysik, dakht zikh,","&lt;ober&gt; ikh hob im bakent a por yor frier, a dray yor. er fleg kumen tsu mayne a kuzine.",baym UNCLE?,interviewer,1

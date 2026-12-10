@@ -1,0 +1,4 @@
+word,prefix,verb,speaker,context_before_role,context_before,utterance,context_after,context_after_role,match_index
+tseshtokhn,tse,shtokhn,Lee Shuldman,interviewee,"un er hot im aroysgenumen,","un er hot im tseshtokhn mit a shpiz, mit a, mit a bagnet.","mit,",interviewer,1
+tseshtokhn,tse,shtokhn,Lee Shuldman,interviewee,hot ir gehert,"far kilometers. un me hot im nakher, az er iz shoyn geven tseshtokhn,","un m'hot im arayngedreyt azoy,",interviewee,1
+tseshtokhn,tse,shtokhn,Nina Zlatkin,interviewee,"mir hobn g- gehat gelt, hobn mir tserisn.","mir hobn gehat zakhn, hobn mir UNK hobn mir tse- tseshtokhn.",un m'hot arayngefirt un-...,interviewee,1

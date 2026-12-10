@@ -1,0 +1,4 @@
+word,prefix,verb,speaker,context_before_role,context_before,utterance,context_after,context_after_role,match_index
+tsefloygn,tse,floygn,Mayer Abramovitch,interviewee,"oyfn veg shteyt a boym, shteyt er ayngeboygn,",ale foygl fun dem boym zenen zikh tsefloygn.,"ver keyn mizrekh, ver keyn mayrev un di resht keyn dorem,",interviewee,1
+tsefloygn,tse,floygn,Mayer Abramovitch,interviewee,oyfn veg shteyt a boym shteyt er ayngeboygn.,ale feygl fun dem boym zenen zikh tsefloygn.,ale feygl fun dem boym zenen zikh tsefloygn.,interviewee,1
+tsefloygn,tse,floygn,Mayer Abramovitch,interviewee,ale feygl fun dem boym zenen zikh tsefloygn.,ale feygl fun dem boym zenen zikh tsefloygn.,zeyer sheyn. a sheynem dank.,interviewer,1

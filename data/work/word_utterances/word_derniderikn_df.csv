@@ -1,0 +1,3 @@
+word,prefix,verb,speaker,context_before_role,context_before,utterance,context_after,context_after_role,match_index
+derniderikn,der,niderikn,Lee Shuldman,interviewee,far vos?,"tsu derniderikn! alts undz makhn azoy vi mir zaynen nit keyn me- eh,","makhn undz alts payn un derniderikn, undz makhn nit keyn mentshn, mir zoln, UNK zoln filn, ye.",interviewee,1
+derniderikn,der,niderikn,Lee Shuldman,interviewee,"tsu derniderikn! alts undz makhn azoy vi mir zaynen nit keyn me- eh,","makhn undz alts payn un derniderikn, undz makhn nit keyn mentshn, mir zoln, UNK zoln filn, ye.","ven hot men aykh, uh, dos ershte mol opgeshert di hor?",interviewer,1

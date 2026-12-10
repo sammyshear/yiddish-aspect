@@ -1,0 +1,4 @@
+word,prefix,verb,speaker,context_before_role,context_before,utterance,context_after,context_after_role,match_index
+bagrayfn,ba,grayfn,Fanny Portnoy,interviewee,"ver hot zikh gekent forshteln &lt;aza, az es zaynen&gt; do a",a tsivilirte land zol zayn azoy merderish? ver hot dos gekent bagrayfn UNK,ver hot dos gekent zikh forshteln?,interviewee,1
+bagrayfn,ba,grayfn,Lee Shuldman,interviewee,der mentsh iz UNK,"hot dos nit gekent bagrayfn az aza zakh pasirt,",vos me hot gezen un ge-,interviewee,1
+bagrayfn,ba,grayfn,Lee Shuldman,interviewee,"az s'hot geklungen azoy, UNK, a- a-","a- az di mentshn... m'hot dos nit gekent bagrayfn, di ge- eh, di gevaldn, azoy vi me shekht vemen.","biz er iz geshtorbn in der fri,",interviewee,1

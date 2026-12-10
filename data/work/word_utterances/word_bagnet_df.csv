@@ -1,0 +1,3 @@
+word,prefix,verb,speaker,context_before_role,context_before,utterance,context_after,context_after_role,match_index
+bagnet,ba,gnet,Lee Shuldman,interviewee,"un er hot im aroysgenumen,","un er hot im tseshtokhn mit a shpiz, mit a, mit a bagnet.","mit,",interviewer,2
+bagnet,ba,gnet,Lee Shuldman,interviewee,un aroysgenumen di bagnet.,"es geyt &lt;aza kh-&gt;, azoy vi a meser, a bagnet.",un er hot im,interviewee,1
